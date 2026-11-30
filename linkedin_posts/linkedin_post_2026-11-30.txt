@@ -1,0 +1,21 @@
+AI in Healthcare: Daily Research Roundup — November 30, 2026
+
+Today's new machine learning studies spanned cardiovascular, renal, and oncology risk prediction. A two-layer random forest/gradient boosting model for on-site coronary heart disease prediction and a machine learning time-to-event model for one-year MACE risk after PCI in 3,159 South Korean acute coronary syndrome patients both aimed to improve on static risk scores. In sepsis-associated acute kidney injury, a deep learning model (ORAKLE) trained on more than 30,000 ICU patients across three datasets reached a Brier score of 0.21 for predicting 30-day adverse kidney events, while a separate dual-timepoint model reported an AUC of 0.839 at 48 hours. A Radiology study comparing deep learning with six radiologists across 2,251 patients found pancreatic cancer detection models matched radiologists on contrast-enhanced CT (99% AUC each) and modestly exceeded them on non-contrast CT (93% vs 91%), with roughly 45% higher sensitivity for tumors 20mm or smaller. Three new readmission-prediction studies reported AUCs in the 0.68–0.84 range, a reminder that performance still varies by setting and data availability.
+
+On the LLM side, a Radiology multireader study found that Claude 3.5 Sonnet-generated clinical history summaries were rated more comprehensive and factual than clinician-written ones by 20 radiologists, and ranked most useful for protocoling (40.9%) and interpretation (44.6%). A Cell Reports Medicine study of medication-safety decision support across 16 specialties found that a pharmacist-plus-LLM "copilot" setup outperformed either an LLM alone or a pharmacist alone. Separately, a Frontiers in Digital Health study found ChatGPT-5 outperforming neurology residents on board-style questions (84.1%), while Claude trailed residents on the same question set (56.1%) — a reminder that model rankings can flip across benchmarks and specialties. New benchmarks (ER-Reason, MR-Bench, VivaBench, and an evidence-traceable reasoning benchmark) continue to probe whether strong exam performance translates into real clinical reasoning.
+
+Agentic systems also saw notable activity. A Mass General Brigham agentic workflow for screening clinical notes for early cognitive-decline concerns, requiring no human intervention after deployment, reached F1 0.93 (versus 0.87 for expert-tuned prompting) and 98% specificity in real-world validation across more than 3,300 notes. Multi-agent literature-review systems (PARIS, ReviewPilot) continued to push automated, PRISMA-guided screening and extraction, while an "AI scientist" agent, El Agente Fármaco, proposed drug candidates with competitive docking scores against an expert-led campaign. A new governance paper cautioned that deploying multi-agent AI in hospitals without matching oversight frameworks can amplify operational and clinical risk.
+
+Across all three areas, the pattern is similar: narrow, well-validated gains on specific tasks, alongside a growing emphasis on calibration, governance, and human oversight before broader clinical deployment.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #DigitalHealth #HealthTech
+
+Sources:
+1. Deep learning detection of pancreatic cancer at contrast-enhanced and noncontrast CT — https://pubs.rsna.org/doi/10.1148/radiol.253122
+2. ORAKLE: deep learning risk prediction for MAKE30 in sepsis-associated AKI — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12105202/
+3. Radiologically relevant clinical history summarization with large language models — https://pubs.rsna.org/doi/10.1148/radiol.253238
+4. LLM-based clinical decision support for medication safety across specialties — https://pmc.ncbi.nlm.nih.gov/articles/PMC12629785
+5. Evaluation of multiple generative large language models on neurology board-style questions — https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2025.1737882/full
+6. Autonomous agentic workflow for clinical detection of cognitive concerns — https://www.nature.com/articles/s41746-025-02324-4
+7. El Agente Fármaco: a scalable AI scientist for drug discovery — https://arxiv.org/abs/2611.03832
+8. From siloed algorithms to compliance-first agentic platforms for hospital AI — https://arxiv.org/abs/2608.06112
