@@ -1,0 +1,22 @@
+AI in Healthcare: Daily Research Roundup — December 1, 2026
+
+In machine learning models, three new prognostic and risk-prediction studies focused on mortality and early risk. A Frontiers in Medicine nomogram combining dynamic SOFA changes over the first three ICU days with patient age predicted 28-day mortality with C-indices of 0.852 and 0.845 across baseline-severity subgroups, externally validated on MIMIC-IV. A related nomogram built from seven immune-inflammatory-nutritional indicators targeted 28-day mortality in 635 sepsis patients with acute respiratory distress syndrome, evaluated by AUC, calibration, and decision curve analysis. On the deep learning side, a new hierarchical temporal graph neural network (HiTGNN), paired with a lightweight LLM-distillation verifier (REVEAL), improved early, opportunistic screening for type 2 diabetes from longitudinal clinical notes, with fairness analysis showing more equitable performance across patient subgroups than prior approaches.
+
+On the LLM side, GPT-5 showed large gains over GPT-4o on multimodal medical reasoning, improving scores by roughly 30-36 percentage points on the MedXpertQA MM benchmark. A mixed-methods JMIR study validated NeuroBot, a retrieval-augmented chatbot for neurosurgery patient education, with expert reviewers rating its accuracy at 5.70/6 and relevance at 5.58/6. A separate JMIR study found more mixed results: a GPT-4 pipeline used to simplify NHS clinical guideline text introduced omissions in 20% of subsections and changes in meaning in 12%, reinforcing that LLM-edited clinical text still needs careful human review.
+
+In agentic AI, new work pushed multi-agent systems into operational and discovery roles. CLADD, a retrieval-augmented multi-agent framework, outperformed general-purpose and domain-specific LLMs on several drug discovery tasks without fine-tuning, while AstraZeneca researchers described ChatInvent, an agentic system now integrated into their real-world discovery pipeline. On the operations side, multi-agent reinforcement learning approaches showed improved performance for both operating-room scheduling and hospital-wide patient flow optimization in simulation, and a new benchmark, ORAgentBench, found that even the best LLM agents solved only about 35% of realistic operations-research tasks end to end.
+
+Across today's studies, the throughline is incremental but concrete: better-calibrated risk models, measurable LLM gains alongside persistent accuracy gaps, and agentic systems moving from proof-of-concept into pipelines and operational workflows, still under close human review.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #DigitalHealth #HealthTech
+
+Sources:
+1. Integrating dynamic SOFA changes and age to predict 28-day mortality in ICU patients — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12883776/
+2. A risk prediction model based on immune-inflammatory-nutritional indicators for 28-day mortality in sepsis-associated ARDS — https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1764044/full
+3. Early risk prediction with temporally and contextually grounded clinical language processing — https://arxiv.org/abs/2511.22038
+4. Capabilities of GPT-5 on multimodal medical reasoning — https://arxiv.org/abs/2508.08224
+5. Development and validation of a large language model-powered chatbot for neurosurgery (NeuroBot) — https://www.jmir.org/2025/1/e74299
+6. Improving the understandability of clinical guidelines: a GPT-4-based pipeline — https://www.jmir.org/2026/1/e81915
+7. RAG-enhanced collaborative LLM agents for drug discovery (CLADD) — https://arxiv.org/abs/2502.17506
+8. Democratising real-world drug discovery through agentic AI (ChatInvent) — https://research.chalmers.se/en/publication/550414
+9. ORAgentBench: can LLM agents solve challenging operations research tasks end to end? — https://arxiv.org/abs/2606.19787
