@@ -1,0 +1,24 @@
+AI in Healthcare: Daily Research Roundup — December 2, 2026
+
+In machine learning models, several new studies targeted mortality, diagnosis, and screening. A Frontiers in Medicine study built a 28-day mortality model for severe pneumonia around the lactate dehydrogenase-to-albumin ratio, testing nine algorithms and finding random forest performed best. A deep learning model trained on 83,689 chest X-rays from nearly 38,000 patients showed routine radiographs could opportunistically flag moderate-to-severe kidney function decline, while a new single-lead ECG model, Pocket-K, reached an external-validation AUROC of 0.808 for noninvasive hyperkalemia detection (0.861 for severe cases, NPV above 99.3%). A JMIR meta-analysis of 14 studies and 12,743 patients found ML/DL perform well diagnosing cervical degenerative disease from imaging, but concluded no system is ready to replace physician judgment.
+
+In LLMs, new work probed both promise and risk in clinical communication. A JMIR study comparing physician and chatbot answers to 100 patient questions found ChatGPT and Gemini responses were far longer and more emotionally varied than physicians' largely neutral answers. A multiagent LLM framework for acute ischemic stroke treatment selection raised physician decision accuracy from 73.1% to 88.6% (P<.001). On the cautionary side, a German study found physicians said they would act on 68% of AI-generated abstracts later shown to contain hallucinated evidence, and a network meta-analysis of 168 studies (35,896 questions) found humans still outperform every tested LLM on top-1 diagnostic accuracy.
+
+In agentic AI, new systems extended multi-agent designs into guideline-writing and evidence synthesis. GUIDE, a multi-agent copilot, delegates labor-intensive evidence-gathering in clinical guideline development to specialized agents while keeping expert judgment as final arbiter. ClinicalAgent, a GPT-4-based planning-and-reasoning system, reported a 0.7908 PR-AUC on clinical trial outcome prediction, a 0.33 improvement over standard prompting. M-Reason, a multi-agent system for cancer-research evidence synthesis, combined parallel agents over sources like CIViC and PharmGKB with explicit citations to produce auditable reports.
+
+The throughline: narrow ML models keep posting strong discrimination on single clinical questions, LLMs keep showing real gains in structured decision support alongside real risks in unsupervised use, and agentic systems are being pushed toward auditable, human-supervised roles rather than autonomous ones.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #DigitalHealth #HealthTech
+
+Sources:
+1. Establishment and validation of a 28-day mortality prediction model based on LAR in severe pneumonia — https://pmc.ncbi.nlm.nih.gov/articles/PMC12869708/
+2. Deep learning model using raw chest radiographs to predict kidney function decline — https://pmc.ncbi.nlm.nih.gov/articles/PMC12920974/
+3. AI-enabled single-lead ECG for non-invasive hyperkalemia detection (Pocket-K) — https://arxiv.org/abs/2603.14177
+4. Machine learning and deep learning for diagnosis of cervical degenerative diseases: systematic review and meta-analysis — https://www.jmir.org/2026/1/e92008
+5. Comparison of emotional content in text responses from physicians and AI chatbots — https://www.jmir.org/2026/1/e85516
+6. A multiagent LLM framework for emergency treatment recommendation in acute ischemic stroke — https://www.jmir.org/2026/1/e96304
+7. Hallucinated evidence and real-world risk: physicians' intent to act on AI-generated abstracts — https://www.jmir.org/2026/1/e91095
+8. Accuracy of large language models when answering clinical research questions: network meta-analysis — https://pmc.ncbi.nlm.nih.gov/articles/PMC12079073/
+9. GUIDE: computationally augmented consensus for trustworthy clinical practice guidelines — https://arxiv.org/pdf/2610.16108
+10. ClinicalAgent: clinical trial multi-agent system with LLM-based reasoning — https://arxiv.org/abs/2404.14777
+11. Biomedical reasoning in action: multi-agent system for auditable biomedical evidence synthesis (M-Reason) — https://arxiv.org/html/2510.05335v1
