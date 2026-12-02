@@ -1,0 +1,21 @@
+Daily AI-in-healthcare research roundup
+
+Several new machine learning and deep learning prediction models appeared in the literature today. A bilayer feature fusion framework combining multihead attention with adaptive differential privacy reached a concordance index of 0.799 for pan-cancer survival prediction across 20 cancer types, ahead of the MultiSurv baseline (0.771), while adding privacy protection at a cost of only 0.01-0.03 in accuracy. In bladder cancer, a CatBoost model predicting outcomes after radical cystectomy reached mean absolute errors of 18.68 months (disease-free survival) and 14.6 months (overall survival), with 78.6% recall for tumor-related deaths. Other new models targeted early-onset gastric cancer survival, in-hospital stroke prediction from wearable PPG signals, early risk prediction across five chronic diseases (diabetes, hypertension, CKD, COPD, and ischemic heart disease), and the robustness of SHAP explanations in Alzheimer's diagnostic and prognostic models.
+
+On the LLM side, today's additions focused heavily on mental health applications. A benchmark testing 15 frontier AI chatbots on 112 psychiatric triage vignettes found accuracy ranging from 42.0% to 71.8%, with chatbots rarely under-triaging emergencies (5.6% of cases) but leaning toward over-triage overall. A related study comparing GPT-4 variants to nurse practitioners on youth mental health triage found substantial agreement (Cohen's kappa 0.76-0.78). Separately, a matched case-control study of over 20,000 primary care visits found that AI ambient scribes produced more detailed psychiatric documentation, yet were associated with significantly fewer psychiatric referrals, diagnoses, or prescriptions than human-scribed visits - a reminder that better notes don't automatically translate into more clinical action.
+
+In agentic AI, a new case study introduced VERDICT, a system that translates clinical trial eligibility rules into formal logic so an SMT solver - not just an LLM - makes the matching decision, improving consistency and rationale faithfulness over LLM-only baselines. Another paper proposed an agentic pipeline using GPT-5.1, Gemini 3 Pro, and Claude Sonnet 4.5 to orchestrate specialized tools for training-free 3D neuro-radiological image analysis.
+
+Across all three areas, a common thread stands out: technical performance gains are increasingly paired with scrutiny of whether those gains change real clinical behavior and decisions, not just benchmark scores.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #DigitalHealth #MentalHealthAI
+
+Sources:
+1. Bilayer feature fusion pan-cancer survival model — https://medinform.jmir.org/2026/1/e83743
+2. ML survival prediction after radical cystectomy for bladder cancer — https://periop.jmir.org/2026/1/e86666
+3. In-hospital stroke prediction from PPG signals — https://arxiv.org/abs/2602.09328
+4. One-shot emergency psychiatric triage across 15 AI chatbots — https://arxiv.org/pdf/2604.25415
+5. ChatGPT vs. clinicians on youth mental health emergency triage — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12264314/
+6. AI ambient scribes and psychiatric documentation/treatment in primary care — https://pubmed.ncbi.nlm.nih.gov/41563771/
+7. VERDICT: accountable AI for clinical trial matching — https://arxiv.org/pdf/2609.03366
+8. Agentic LLMs for training-free neuro-radiological image analysis — https://arxiv.org/pdf/2604.16729
