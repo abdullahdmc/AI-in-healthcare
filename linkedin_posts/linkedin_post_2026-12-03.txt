@@ -1,0 +1,21 @@
+AI in Healthcare: Daily Research Roundup — December 3, 2026
+
+On the machine-learning side, several new prediction models reported strong but mixed validation results. A multicenter study built a causal, interpretable ML tool using nine features to predict postoperative complications after cranioplasty, validated across geographic and temporal external cohorts. Separately, an Extra Trees model trained on patient-reported survey data from 1,318 US adults with cardiovascular risk factors reached an AUROC of 0.93 for hospitalization and 0.99 for 90-day readmission. A compact wearable neural network (SweetDeep, under 3,000 parameters) screened for type 2 diabetes from six days of smartwatch sensor data in 285 participants, reaching 82.5% patient-level accuracy. Elsewhere, a lung pathology foundation model's AUC for lymph-node metastasis prediction dropped from 0.975 retrospectively to 0.849 prospectively, and a new breast cancer imaging framework reported a 0.94 AUC for benign-versus-malignant classification — a reminder that validation setting continues to shape reported performance across this space.
+
+On LLMs in healthcare, this week's work leaned toward evaluation and reliability. Two new benchmarking efforts — BioPulse-QA (2,280 expert-verified QA pairs with perturbed variants) and Medmarks (30 benchmarks across 61 models) — aim to measure medical factuality and robustness more rigorously. A GPT-5 safety study found the model adopted or elaborated on fabricated clinical claims in 65% of adversarial runs, versus 53% for GPT-4o, though a single corrective prompt cut that to 7.67%. A pilot test of GPT-5 for esophageal cancer staging from PET imaging concluded it has not yet reached physician-level accuracy. Separately, a qualitative study found only 28.6% of nurses had tried using chatbots for patient education, with accuracy and transparency the main concerns.
+
+In agentic AI, several multi-agent systems reported concrete performance gains. EviSearch, a multi-agent evidence-extraction system for clinical trials, reached 91.7% autonomous accuracy on a clinician-annotated benchmark, rising to 95.22% after human review of 15.6% of cells. HeartAgent, an autonomous cardiology diagnosis system, improved top-3 diagnostic accuracy by over 36% and 20% across two evaluation settings, and clinicians using it showed 26.9% higher diagnostic accuracy than unaided experts. Other new systems extended agentic approaches to drug discovery (El Agente Fármaco), EHR question answering (EHRNavigator), and hospital administrative workflow simulation (H-AdminSim).
+
+Across all three areas, the throughline is the same: raw capability keeps improving, but rigorous external validation and human-in-the-loop review remain what separates promising prototypes from clinically trustworthy tools.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. A Causal and Interpretable Machine Learning Framework for Postcranioplasty Risk Prediction and Surgical Decision Support — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12923646/
+2. Development of Machine Learning Models to Predict Risk of Hospitalisation and 90-Day Readmission Among Patients With Cardiovascular Risk Factors — https://pubmed.ncbi.nlm.nih.gov/41475883/
+3. SweetDeep: A Wearable AI Solution for Real-Time Non-Invasive Diabetes Screening — https://arxiv.org/pdf/2512.03471
+4. BioPulse-QA: A Benchmark for Factuality and Robustness in Medical Question Answering — https://www.arxiv.org/pdf/2601.12632
+5. New Model, Old Risks: GPT-5 Sociodemographic Bias and Adversarial Hallucination Vulnerability — https://research.bidmc.org/radiology-research/publications/new-model-old-risks-sociodemographic-bias-and-adversarial-hallucinations-vulnerability
+6. EviSearch: Trustworthy Extraction and Synthesis of Clinical Trial Evidence With Agents That Improve With Use — https://arxiv.org/pdf/2604.14165
+7. HeartAgent: An Autonomous Agent System for Explainable Differential Diagnosis in Cardiology — https://arxiv.org/pdf/2603.10764
+8. El Agente Fármaco: A Scalable AI Scientist for Drug Discovery — https://arxiv.org/pdf/2611.03832
