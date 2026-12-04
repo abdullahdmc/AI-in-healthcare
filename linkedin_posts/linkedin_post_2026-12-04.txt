@@ -1,0 +1,21 @@
+Daily AI in Healthcare Research Roundup — December 4, 2026
+
+Several new machine learning models for prognosis and risk prediction appeared this week. A BMC Neurology study tested five algorithms on routine clinical and cognitive data from 761 participants to classify Alzheimer's disease status, reaching AUC 0.83-0.86 for distinguishing dementia from non-dementia, though the authors flagged a need for external validation. In COPD, a UK primary-care model using 61 predictors estimated 10-year risk of major cardiovascular and respiratory events with AUROC rising from 0.78 at 5 years to 0.82 at 10 years. A cross-ethnicity validated model for chronic kidney disease progression, built on a Chinese cohort and tested on UK and US aging studies, added frailty and metabolic indices to standard risk factors. And a MIMIC-IV cohort study found an XGBoost model could predict 30-day mortality in ICU patients with sepsis-associated delirium within 24 hours of admission.
+
+On the LLM side, a real-world cohort study had four physicians and twelve LLMs independently triage emergency department patients: clinicians outperformed the models overall on triage and specialty assignment, though a few contemporary LLMs matched top clinicians, and admission prediction showed high sensitivity (0.80-0.95). A separate JAMA Network Open study found text-embedding models paired with gradient boosting could detect depression (AUROC 0.841) and suicide risk (AUROC 0.724) from patient narratives. Other new work evaluated LLM-generated synthetic operative notes and LLM-based EHR querying.
+
+Agentic systems continue to move from general frameworks toward specific clinical tasks. TrialTriage, a semiautonomous phase I oncology prescreening workflow combining an LLM with a rule engine, reached 100% concordance with ground truth on synthetic cases in 2.3 minutes per 30-case batch. Other new agentic work spans patient-trial matching from EHR data, an agentic radiology scheduling assistant, a proposed "agentic operating system" for hospital deployment, and an evaluation of six drug-discovery agent frameworks that found five capability gaps limiting their use beyond small-molecule discovery.
+
+Across all three areas, the pattern is consistent: models and agents are getting more specific and better validated, but human oversight and external validation remain the gating factors before broader clinical deployment.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Machine-learning Alzheimer's disease classification model — https://doi.org/10.1186/s12883-026-05514-z
+2. COPD 10-year cardiovascular/respiratory risk model — https://pubmed.ncbi.nlm.nih.gov/41834989/
+3. Sepsis-associated delirium 30-day mortality model (MIMIC-IV) — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12778124/
+4. Human vs. AI emergency department triage cohort study — https://www.jmir.org/2026/1/e91442
+5. LLMs and text embeddings for depression/suicide detection — https://pubmed.ncbi.nlm.nih.gov/40408109/
+6. TrialTriage phase I oncology trial prescreening workflow — https://formative.jmir.org/2026/1/e100779
+7. Beyond SMILES: evaluating agentic drug-discovery systems — https://arxiv.org/abs/2602.10163
+8. Agentic operating system proposal for hospitals (OpenClaw) — https://arxiv.org/abs/2603.11721
