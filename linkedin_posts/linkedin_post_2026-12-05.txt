@@ -1,0 +1,22 @@
+Daily AI in Healthcare Research Roundup — December 5, 2026
+
+On the modeling side, a Dutch benchmark compared classical machine learning, deep learning, and zero-shot LLMs on free-text clinical narratives from 3,482 patients for cardiac risk classification; a custom Transformer architecture outperformed both the traditional baselines and the generative LLMs on F1 score and Matthews correlation coefficient. A CAR-T cell therapy study in 302 patients with relapsed/refractory multiple myeloma built a nomogram from the CONUT nutritional score and clinical variables to predict prolonged hematological toxicity, reaching a bias-corrected training AUC of 0.815 versus 0.706 for the existing CAR-HEMATOTOX model. A separate methods paper, CONVERSE, combined variational autoencoders with contrastive learning for joint survival prediction and risk stratification, reporting competitive or superior performance against existing deep survival methods across four benchmark datasets.
+
+On the LLM side, a vignette survey of 191 caregivers found that accuracy, credibility, and actionable guidance mattered more than answer length when judging AI medical chatbots, concluding that current evaluation frameworks only partly capture what caregivers actually value. A Korean study benchmarked GPT-4o, Claude 3.5, and Gemini 2.5 against psycho-oncologists' distress ratings across 39 symptom items in cancer patient interviews, finding strong overall agreement but distinct error patterns between models and clinicians. A randomized trial of a ChatGPT-based digital counseling tool in chemotherapy-naive cancer patients reported reduced anxiety and depression scores ahead of the second chemotherapy cycle.
+
+In agentic AI, a new benchmark called RWE-bench tested whether LLM agents can generate real-world evidence from observational medical databases; across 162 tasks and three agent scaffolds, the best agent reached only 39.9% task success, with scaffold choice alone shifting performance by more than 30 percentage points. A related JMIR pilot study evaluated Claude as a clinical data analysis agent across three interaction modes and five workflow stages, finding it could generate relevant research questions but also produce methodologically flawed outputs that looked plausible to non-expert reviewers. On drug discovery, FROGENT, a multi-agent system pairing an orchestrating agent with three specialized sub-agents, reported outperforming six baseline methods across eight drug-design benchmarks.
+
+Across all three areas, today's results point the same way: narrower, disease-specific models keep posting incremental validation gains, while general-purpose agentic systems still show modest success rates on open-ended real-world tasks, underscoring why human oversight remains necessary before broader autonomous use in clinical settings.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Dutch clinical-narrative cardiac risk classification benchmark — https://arxiv.org/abs/2603.09685
+2. CONUT-based nomogram for CAR-T hematological toxicity in multiple myeloma — https://pubmed.ncbi.nlm.nih.gov/41809108/
+3. CONVERSE deep variational contrastive survival model — https://arxiv.org/abs/2602.01367
+4. Caregiver trust and satisfaction with AI medical chatbots — https://www.jmir.org/2026/1/e88126
+5. LLMs vs. psycho-oncologists for distress rating in cancer interviews — https://www.jmir.org/2026/1/e91405
+6. ChatGPT-based digital counseling trial for cancer patients — https://pubmed.ncbi.nlm.nih.gov/40215593/
+7. RWE-bench: can LLM agents generate real-world evidence? — https://arxiv.org/abs/2603.22767
+8. Claude as a clinical data analysis agent (performance, failures, oversight) — https://www.jmir.org/2026/1/e99597
+9. FROGENT multi-agent drug design system — https://arxiv.org/abs/2508.10760
