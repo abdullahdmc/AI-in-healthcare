@@ -1,0 +1,23 @@
+Daily AI in Healthcare Research Roundup — December 6, 2026
+
+On the modeling side, several new prognostic approaches moved away from the classic Cox model: SurvKAN, built on Kolmogorov-Arnold Networks, treats time as an explicit input and matched or beat classical and deep survival baselines on 6 of 10 benchmark datasets by concordance index; a related tabular foundation model, Survival In-Context, is pretrained only on synthetic data and produces individualized survival curves in a single forward pass with no task-specific tuning. A systematic review of multiomics machine learning models for stroke risk stratification reported AUCs ranging from 0.748 to 0.973, with the strongest externally validated result from a support vector machine trained on paired metabolomics-proteomics data, though the authors flagged small sample sizes and inconsistent reporting as ongoing limits. In chronic kidney disease, an ensemble model (Random Forest, XGBoost, LightGBM) predicting renal function decline reached an AUC of 0.89 across 1,200 patients, outperforming a traditional Cox model's 0.82.
+
+On the LLM side, a JMIR comparative study had eight LLMs and eight human readers detect and correct errors in Chinese radiology reports: DeepSeek-R1 led with an 89% detection rate on the test set and 94% on external MIMIC-III validation, with 95% correction accuracy. A UCSF pipeline used GPT-4 to automatically extract 16 structured clinical elements from unstructured MRI reports into a urologic outcomes database, processing 1,800 reports with 100% completion in under 9 seconds each at roughly a cent per report. A 37-study scoping review mapped how LLMs support communication between patients, clinicians, and the public, finding information conversion and interactive content generation as the dominant use cases so far.
+
+In agentic AI, a prospective, unblinded deployment at Stanford Health Care put an EHR-integrated LLM agent, SCM Navigator, into live use triaging surgical patients for co-management consults; against physicians' own determinations it reached 0.94 sensitivity and 0.74 specificity, with most of the remaining mismatches traced to workflow gaps rather than the model itself. A separate multi-agent diagnostic pipeline, MDIA, scored 0.6272 on the full HealthBench Professional benchmark using a seven-node, specialty-routed architecture, about 3.7 points above a ChatGPT-for-Clinicians baseline. A new benchmark and matching multi-agent system, MeDxBench and MeDxAgent, tested interactive diagnosis across 4,421 cases in 20 specialties, with the agent closing just over half the accuracy gap to a full-information oracle. In genomics, two separate agentic frameworks, ARGUS and AIVARI, took different angles on evidence-grounded variant interpretation, with AIVARI reporting 0.905 group sensitivity across 6,460 gene-disease hypotheses in a 300-case clinical cohort.
+
+Taken together, today's crop shows prognostic modeling edging toward foundation-model and synthetic-data approaches that need less task-specific tuning, LLM tools proving themselves on narrow, well-defined documentation and QA tasks, and agentic systems starting to clear the bar from benchmark demonstrations into at least one real hospital deployment — still with human oversight close at hand.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. SurvKAN: Kolmogorov-Arnold Network survival model — https://arxiv.org/abs/2602.02179
+2. Machine learning for stroke risk stratification using multiomics data (systematic review) — https://www.jmir.org/2026/1/e85654
+3. Ensemble machine learning for renal function decline in chronic kidney disease — https://pmc.ncbi.nlm.nih.gov/articles/PMC12598044
+4. LLMs for error detection/correction in Chinese radiology reports — https://www.jmir.org/2026/1/e94689
+5. Generative AI pipeline for automated clinical data extraction from EHRs (UODBLLM) — https://bioinform.jmir.org/2026/1/e70708
+6. LLMs in health care communication (scoping review) — https://www.jmir.org/2026/1/e84726
+7. SCM Navigator: EHR-integrated LLM agent for surgical patient triage (Stanford deployment) — https://arxiv.org/abs/2603.17234
+8. MDIA multi-agent diagnostic intelligence pipeline — https://arxiv.org/abs/2605.24699
+9. MeDxAgent / MeDxBench multi-agent diagnostic consultation — https://arxiv.org/abs/2606.03416
+10. AIVARI: evidence-grounded agentic LLM for variant reportability — https://icml.cc/virtual/2026/70835
