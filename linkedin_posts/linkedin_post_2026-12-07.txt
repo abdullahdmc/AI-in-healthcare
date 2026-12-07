@@ -1,0 +1,21 @@
+Daily AI-in-healthcare research roundup
+
+In prognostic and diagnostic modeling, a new arXiv preprint introduces HealthPoint, which represents clinical events as points in a four-dimensional space (content, time, modality, patient case) to predict in-hospital mortality from incomplete, multimodal EHR data, reporting state-of-the-art robustness as data completeness varies. A Frontiers in Endocrinology study externally validated a machine-learning model for diabetes progression on 3,081 participants from the US Diabetes Prevention Program, testing whether a model built in one population generalizes to another. And a Radiology: Artificial Intelligence paper simulated AI-driven CT queue prioritization across nearly 335,000 emergency department visits, finding that flagging scans likely to show actionable findings cut median wait times by 10.75 minutes and 90th-percentile wait times by 43.36 minutes versus standard first-in-first-out ordering.
+
+On the LLM side, one preprint proposes Cross-Architecture Proxy Tuning, a method for pairing a newer general-purpose LLM with an older clinical model without retraining, reporting a 17.6% average improvement over a prior ensembling approach across six clinical benchmarks. A University at Buffalo study also tested an LLM-based triage assistant on 133 pediatric trauma activations, reporting accuracy comparable to trauma staff and roughly tripled odds of staff correcting an initial wrong call after seeing the model's output.
+
+In agentic AI, four new multi-agent systems target radiology report generation and biomedical research. MARCH assigns CT report drafting and review to Resident, Fellow, and Attending agents modeled on a radiology department's hierarchy, while MAC-RRG and CogRad apply knowledge-graph-guided and cognitively-structured multi-agent pipelines to chest X-ray reporting. Separately, STELLA is a self-evolving research agent that builds its own tool library over time and shows accuracy improving with continued use on biomedical benchmarks.
+
+Across all three areas, the common thread is validation under realistic constraints — missing data, cross-population generalization, and iterative multi-agent checking — rather than headline accuracy alone.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech #DigitalHealth
+
+Sources:
+1. HealthPoint (in-hospital mortality from incomplete EHRs) — https://arxiv.org/abs/2604.04614
+2. External validation of ML model for diabetes progression in prediabetes — https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1746570/full
+3. Simulation of AI-driven imaging queue prioritization in the ED — https://pubs.rsna.org/doi/10.1148/ryai.260778
+4. Cross-Architecture Proxy Tuning for clinical LLMs — https://arxiv.org/abs/2601.03423
+5. LLM-assisted pediatric trauma triage (University at Buffalo) — https://www.buffalo.edu/news/releases/2026/07/Trauma-triage-can-LLM-help-UB-Surgery.html
+6. MARCH: multi-agent CT report generation — https://arxiv.org/abs/2604.16175
+7. MAC-RRG: multi-agent X-ray report generation — https://arxiv.org/abs/2609.26124
+8. STELLA: self-evolving biomedical research agent — https://arxiv.org/abs/2507.02004
