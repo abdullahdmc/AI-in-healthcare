@@ -1,0 +1,23 @@
+Daily AI-in-healthcare research roundup
+
+In prognostic and diagnostic modeling, a JMIR Cancer study built an explainable XGBoost model for metastatic cancer survival on the MSK-MET dataset, reaching a concordance index of 0.70 versus 0.66 for a traditional Cox model (74% accuracy, AUC 0.82), with metastatic site count and tumor mutational burden among the top SHAP-identified drivers. A companion JMIR paper used transfer learning from the PREDICT v3 tool for five-year breast cancer survival prediction, improving calibration substantially while holding discrimination steady, with gains confirmed in an external SEER cohort but not in TEAM. A JMIR Medical Informatics review of ML prognostic models for spinal cord injury found the literature heterogeneous and largely missing external validation. And a new preprint on causal multimodal AI for chemosensitivity, trained on over 9,000 breast cancer patients across twelve countries, estimated it could cut chemotherapy use by about 30% at the same recurrence-free rate.
+
+On the LLM side, a meta-analysis pooling 20 studies, seven models, and 2,787 cases found LLMs show real diagnostic ability relative to clinicians, though the authors still call for larger studies. A preprint on verifiable EHR summarization for heart failure admissions found physicians answered clinical questions about as accurately with LLM summaries as with standard chart review (88.0% vs 86.4%), with most saying the summaries would save time. A Finnish EHR study found medically or language-adapted open-source LLMs showed no systematic edge over general-purpose models, while a new MedEvalArena benchmark found frontier models cluster tightly on answering accuracy (85.7-91.7%) but differ more in question validity.
+
+In agentic AI, a Mount Sinai study in npj Health Systems found an orchestrated multi-agent system held accuracy far better than a single LLM as workload scaled — 90.6% to 65.3% across batch sizes of 5 to 80 tasks, versus a single agent's drop from 73.1% to 16.6% — while using up to 65-fold fewer tokens. Other new research-automation agents target scientific discovery more broadly: S1-NexusAgent reports state-of-the-art results across biology, chemistry, and materials-science benchmarks, while ATHENA-R1 reasons over 212 biomedical tools for drug treatment decisions.
+
+Across all three areas, today's studies share a theme: external validation, calibration under real-world drift, and performance under scale are where these systems are increasingly being tested, not just headline accuracy on a single benchmark.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech #DigitalHealth
+
+Sources:
+1. Explainable AI for mortality risk in metastatic cancer (MSK-MET) — https://cancer.jmir.org/2026/1/e74196
+2. Transfer learning for five-year breast cancer survival prognosis — https://www.jmir.org/2026/1/e88665
+3. Systematic review of ML prognostic models in spinal cord injury — https://medinform.jmir.org/2026/1/e84980
+4. Causal multimodal AI for chemosensitivity prediction — https://arxiv.org/abs/2609.13567
+5. Diagnostic accuracy of clinicians vs. LLMs (meta-analysis) — https://pmc.ncbi.nlm.nih.gov/articles/PMC12047852/
+6. Verifiable LLM summarization of EHRs for heart failure chart review — https://pmc.ncbi.nlm.nih.gov/articles/PMC12155021/
+7. MedEvalArena: self-generated, peer-judged LLM medical reasoning benchmark — https://www.jmir.org/2026/1/e96885
+8. Orchestrated multi-agent AI sustains accuracy under clinical-scale workloads (Mount Sinai) — https://scholars.mssm.edu/en/publications/orchestrated-multi-agents-sustain-accuracy-under-clinical-scale-w/
+9. S1-NexusAgent: self-evolving multidisciplinary research agent — https://arxiv.org/abs/2602.01550
+10. ATHENA-R1: AI agent for treatment reasoning over a biomedical tool universe — https://arxiv.org/abs/2606.28692
