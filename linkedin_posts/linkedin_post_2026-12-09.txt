@@ -1,0 +1,21 @@
+AI in Healthcare — Daily Research Roundup (December 9, 2026)
+
+Today's new prognostic and risk-prediction literature includes a systematic review of machine learning on real-world data for disease prediction, where random forest was the most common method (42% of studies) and reached an AUC of 0.85 for cardiovascular disease. A new EHR foundation model, ARES/ETHOS, outperformed benchmark models in predicting hospital admission, ICU admission, and prolonged stay using MIMIC-IV data. Two sepsis reviews traced prediction models from traditional scores to multimodal approaches and ML-based early-warning systems, and a hybrid ClinicalT5 model improved 30-day readmission prediction over text-only baselines.
+
+On LLMs in healthcare, Med-Pal, a lightweight fine-tuned medication-question chatbot, reached 71.9% high-quality responses by clinician review, and a JAMIA study found GPT-4 matched physicians in communication quality for rare-disease patient queries. A pragmatic cluster-randomized trial of an LLM decision-support tool across 16 Kenyan primary care facilities (9,691 patients) found it safe but without a significant reduction in 14-day treatment failure (2.2% vs 2.0%). A separate Nature Medicine study is a reminder that benchmarks don't predict real-world use: LLMs alone identified conditions correctly 94.9% of the time, but members of the public using the same models did so under 34.5% of the time. A re-analysis of the widely cited "ChatGPT under-triages 51.6% of emergencies" claim also found it was largely an artifact of evaluation format.
+
+In agentic AI, RiskAgent pairs an LLM with established clinical risk calculators and is evaluated on a new 12,352-question, 154-disease benchmark. Other new multi-agent systems target diagnosis: a deliberating "council" of LLM agents improved diagnostic accuracy and safety in ophthalmology, and a knowledge-graph-grounded framework outperformed prior baselines on cerebrovascular/neurology cases. In drug discovery, one agent automates six early-stage computational tasks via tool use, another improved predicted binding affinity by 31% on a single target, and a new benchmark found the strongest frontier model solved only 40.2% of 502 real-world small-molecule design tasks.
+
+Across all three areas, the same pattern holds: these systems perform well in controlled benchmarks, but deployment in human hands, at clinical scale, or on genuinely novel tasks keeps revealing a gap benchmark scores alone don't show.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #DigitalHealth #HealthTech
+
+Sources:
+1. Machine learning on real-world data for disease prediction and management (systematic review) — https://medinform.jmir.org/2025/1/e68898
+2. Foundation model of electronic medical records for adaptive risk estimation (ARES/ETHOS) — https://pmc.ncbi.nlm.nih.gov/articles/PMC12482913
+3. Advances in data-driven early warning systems for sepsis recognition in emergency care (systematic review) — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12424518/
+4. Development and evaluation of a lightweight LLM chatbot for medication enquiry (Med-Pal) — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12410746/
+5. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial — https://doi.org/10.1038/s41591-026-04503-6
+6. Reliability of LLMs as medical assistants for the general public: a randomized preregistered study — https://pubmed.ncbi.nlm.nih.gov/41663592/
+7. RiskAgent: clinical risk prediction agent with the MedRisk benchmark — https://arxiv.org/abs/2503.03802
+8. SMDD-Bench: can LLMs solve real-world small molecule drug design tasks? — https://arxiv.org/abs/2605.21740
