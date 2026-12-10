@@ -1,0 +1,21 @@
+AI in healthcare: today's research additions
+
+New machine learning work this week focused on risk stratification and interpretable models. RetinalVNG-Net, a multimodal deep learning model combining fundus photography, OCT, and clinical metadata across three centers, reached a macro-averaged AUC of 0.944 for distinguishing hypertensive retinopathy, diabetic retinopathy, and neurodegenerative retinal changes, outperforming a single-modality baseline (0.944 vs 0.901). A separate UK Biobank study trained deep learning models on 62,876 fundus photographs from 44,501 participants to predict 12 Alzheimer's-related risk factors from retinal images. On the sepsis side, two interpretable XGBoost models were validated across multicenter and external cohorts: one for early prediction of sepsis-induced coagulopathy (external AUCs of 0.93, 0.86, and 0.83, though performance dropped sharply for late-onset cases) and another for mortality prediction in the same population (AUC 0.899 internally, 0.882-0.904 externally).
+
+On the LLM side, a notable comparison benchmarked a closed-evidence clinical intelligence system against GPT-5, GPT-5.2, and Gemini-3-Pro on a 120-question endocrinology board exam, with the specialized system scoring 87.5% against 69.8-74.6% for the general-purpose models. Other new studies looked at practical deployment: a GPT-4-based note-summarization tool piloted across 22 ambulatory providers showed modest reductions in chart-review time, while a separate multicenter study of ambient AI scribes reported self-reported physician burnout falling from 51.9% to 38.8% over 30 days. Several papers also pushed on LLM-based depression screening from clinical interviews and narratives.
+
+In agentic AI, TrialPanorama paired a 1.66-million-record clinical trial database with an 8B fine-tuned LLM that outperformed 70B generic models across eight systematic-review and trial-design tasks. SynLit, a multi-mode evidence-to-discovery research agent, reported returning 24 clinical trials, 8 knowledge gaps, and 120 patent records in a single run, with all sampled patent identifiers verified against official records.
+
+Across all three areas, the consistent theme is validation under real-world and external conditions rather than benchmark performance alone - from multicenter cohorts in sepsis prediction to head-to-head comparisons against frontier general-purpose LLMs.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. RetinalVNG-Net multimodal retinal risk model — https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1885303/full
+2. Sepsis-induced coagulopathy early prediction (XGBoost) — https://doi.org/10.1186/s12911-026-03471-8
+3. Sepsis-induced coagulopathy mortality prediction (XGBoost) — https://medinform.jmir.org/2026/1/e90285
+4. Mirror vs GPT-5/GPT-5.2/Gemini-3-Pro endocrinology exam benchmark — https://arxiv.org/abs/2602.16050
+5. Ambient AI scribes and physician burnout — https://pubmed.ncbi.nlm.nih.gov/41037268/
+6. GPT-4 ambulatory note-summarization pilot — https://pmc.ncbi.nlm.nih.gov/articles/PMC12403210/
+7. TrialPanorama: LLMs for clinical trial research tasks — https://arxiv.org/abs/2505.16097
+8. SynLit evidence-to-discovery research agent — https://preprints.jmir.org/preprint/116011
