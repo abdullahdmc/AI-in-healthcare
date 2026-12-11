@@ -1,0 +1,22 @@
+AI in healthcare: today's research additions
+
+New prognostic and diagnostic model work centered on mortality prediction and external validation. A multimodal AI model combining structured EHR data, clinical notes, and chest X-ray images was developed on MIMIC data to predict ICU in-hospital mortality from the first 24 hours of admission, then externally validated on a separate MIMIC cohort plus HiRID and eICU. A separate multicenter study applied deep learning to 30-day mortality prediction in critically ill bone and bone marrow metastasis patients, a high-mortality subgroup with limited prior modeling. On readmissions, a national administrative-database study (Pediatric Health Information Systems, 2016-2024) built and externally validated a model predicting 180-day readmissions in children hospitalized for asthma, benchmarked against logistic regression.
+
+On the LLM side, new papers targeted radiology reporting and emergency triage. Ran Score, a clinician-guided, finding-level evaluation metric, benchmarked seven chest X-ray report-generation models across a 21-label taxonomy on MIMIC-CXR and an independent cohort. Multi-RADS, a separate benchmark, tested 41 open-weight small language models plus GPT-5.2 on 1,600 synthetic radiology reports across 10 reporting frameworks. In the ED, a Korean multicenter study found Gemini 2.5 Flash most accurate (73.8%) among several commercial LLMs at classifying patient urgency from real triage conversations, while another paper benchmarked fine-tuning strategies for small, locally deployable ED decision-support models.
+
+In agentic AI, new work clustered around EHR-grounded agents and drug discovery. EHR-ChatQA, a new ICLR 2026 benchmark, found top agents reaching over 90% Pass@5 generating correct SQL on simpler MIMIC-IV/eICU queries but only 60-70% on harder adaptive ones. Stanford's ChatEHR reported about 1,075 trained users and 23,000 sessions in its first three months across chart review, transfer screening, and abstraction tasks. LATCH, an agentic framework for verifiable clinical hypothesis testing, was evaluated on 102 hypothesis tests. On drug discovery, Tippy targeted multi-agent automation of the lab's Design-Make-Test-Analyze cycle, while a separate paper assessed TxAgent's reasoning in the NeurIPS CURE-Bench competition.
+
+The common thread across today's additions is grounding AI systems in real operational constraints - external validation cohorts, governed EHR access, and multi-model benchmarks - rather than single-cohort or single-model claims.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Multimodal AI ICU mortality prediction model (external validation) — https://arxiv.org/abs/2512.19716
+2. Deep learning 30-day mortality prediction, bone/bone marrow metastasis patients — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12564370/
+3. Pediatric asthma readmission ML model (national database) — https://pubmed.ncbi.nlm.nih.gov/41983422/
+4. Ran Score: LLM-based radiology report evaluation metric — https://arxiv.org/pdf/2603.22935
+5. Multi-RADS synthetic radiology report benchmark (41 models) — https://arxiv.org/abs/2601.03232
+6. ChatGPT/Gemini/DeepSeek emergency department triage comparison — https://pubmed.ncbi.nlm.nih.gov/40890624/
+7. EHR-ChatQA: benchmarking EHR database agents — https://arxiv.org/pdf/2509.23415
+8. ChatEHR adoption at an academic medical center — https://arxiv.org/pdf/2602.00074
+9. LATCH: agentic clinical hypothesis testing framework — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12919150/
