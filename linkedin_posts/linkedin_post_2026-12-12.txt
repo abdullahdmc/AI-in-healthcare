@@ -1,0 +1,22 @@
+AI in healthcare: today's research additions
+
+Several new foundation and prognostic models appeared in imaging this week. RenalCLIP, trained on nearly 28,000 CT scans from almost 8,800 patients, improved kidney cancer survival prediction (C-index) over existing CT foundation models while needing only 20% of the training data to match baseline diagnostic performance. OrthoFoundation, a self-supervised model pretrained on about 1.2 million knee X-rays and MRIs, matched or exceeded prior state-of-the-art across 14 diagnosis and prognosis tasks, reaching 77.8% accuracy on osteoarthritis grading. Mammo-FM, trained on over 820,000 mammograms from four US institutions, combined diagnosis, prognosis and automated reporting using roughly a third of the parameters of larger generalist models. A multimodal ECG-plus-EHR model, UniPACT, reported a mean AUROC of 89.37% across mortality, deterioration and ICU-admission tasks. And the large SCARLET-1 study validated an AI prostate MRI system across 22,445 exams in 22 countries, with external AUCs of 0.84-0.89, though performance varied meaningfully by site.
+
+In LLM applications, a pragmatic randomized trial of ambient AI scribes across 238 physicians found modest reductions in burnout and cognitive workload, alongside occasional clinically significant note inaccuracies. Separately, a new benchmark of 555 psychiatric interviews found that LLMs sometimes under-detect anxiety and PTSD when symptom evidence coexists with preserved daily functioning. A guideline-interpretation study found LLMs more accurate and consistent than human specialists at applying complex brain metastases treatment guidelines.
+
+On the agentic side, a multi-agent clinical trial matching system improved eligibility-matching accuracy by up to 8% over prior methods. A reinforcement-learning diagnostic agent trained in a simulated clinical environment outperformed 11 leading LLMs on a 2,200-case benchmark, improving diagnostic accuracy by 11.2%. And a multi-agent biomedical knowledge-discovery system reached a mean expert score of 8.62/10 on protein-function reasoning tasks.
+
+Together, these results point to the same pattern across prognostic models, clinical LLMs and agentic systems: steady technical gains, paired with real limits around generalizability, site variability and failure modes that still require careful validation before clinical use.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. RenalCLIP kidney cancer foundation model — https://arxiv.org/pdf/2508.16569
+2. OrthoFoundation knee pathology model — https://arxiv.org/pdf/2601.18250
+3. SCARLET-1 prostate MRI global validation study — https://pubs.rsna.org/doi/10.1148/radiol.262081
+4. Ambient AI scribe randomized trial — https://pubmed.ncbi.nlm.nih.gov/41497288/
+5. LLM psychiatric screening evidence-weighting benchmark — https://arxiv.org/pdf/2605.23148
+6. LLM interpretation of brain metastases guidelines — https://pubmed.ncbi.nlm.nih.gov/41398379/
+7. Multi-agent clinical trial patient matching (MAKAR) — https://arxiv.org/pdf/2411.14637
+8. DiagAgent diagnostic reinforcement-learning agent — https://arxiv.org/pdf/2510.24654
+9. BioInsight biomedical knowledge-discovery agent — https://arxiv.org/pdf/2606.20997
