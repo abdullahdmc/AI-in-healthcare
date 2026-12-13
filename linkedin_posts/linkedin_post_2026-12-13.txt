@@ -1,0 +1,21 @@
+AI in healthcare: today's research additions
+
+In prognostic and diagnostic modeling, a deep learning framework combining Xception transfer learning with vessel segmentation classified six retinal pathologies including cataracts, diabetic retinopathy and glaucoma. On the cardiovascular side, a comparative study found that a simple AIRE-AF plus CHARGE-AF combination predicted incident atrial fibrillation about as well as more complex AI-enhanced models, while a separate deep learning framework (ResKAN-Attention) predicting subclinical AF in patients with implantable cardiac devices reached a mean AUC of 0.837 in cross-validation and 0.788 on external validation using only routine clinical data. A related study built exploratory machine learning models to quantify cardiovascular risk in patients with both AF and chronic kidney disease. Two systematic reviews, on sepsis prediction and on heart failure mortality prediction, both noted that external validation remains uneven across the field.
+
+In LLM applications, several new reviews assessed conversational AI in sensitive settings: one scoping review covered 24 studies on conversational agents for psychological support in cancer patients, and a separate systematic review examined LLM-based chatbots and agentic AI for mental health counseling, both flagging inconsistent safety and governance reporting. In documentation, feasibility work on AI-assisted ambient scribes for ICU rounds was paired with a qualitative study of ICU clinicians' views, while an earlier ambient-documentation rollout across two health systems reported burnout rates falling from roughly 51% to 29-31% within 42-84 days of use. A new multi-turn benchmark built from real patient questions found that even GPT-5 answered only 41.2% of threads fully correctly.
+
+In agentic AI, new systems extended automation into research and radiology: a deep evidence-based research framework targeted complex medical literature questions, an uncertainty-aware triage agent reached 95.3% accuracy on chest X-ray prioritization at full case coverage, and two separate multi-agent systems tackled radiology report drafting and structuring with built-in quality checks. Other frameworks applied chains or teams of LLM agents to longitudinal EHR data for multi-cancer and lung-cancer risk prediction.
+
+Across all three areas, the common thread remains the same: promising performance numbers paired with explicit calls for more external validation before these systems move from benchmarks into routine care.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Subclinical atrial fibrillation prediction (ResKAN-Attention) — https://pmc.ncbi.nlm.nih.gov/articles/PMC12842029/
+2. Incident atrial fibrillation prediction evaluation — https://pubmed.ncbi.nlm.nih.gov/40850589/
+3. Mental health counseling chatbots and agentic AI systematic review — https://ai.jmir.org/2026/1/e80348
+4. ICU ambient AI scribe feasibility study — https://medinform.jmir.org/2026/1/e85015
+5. ThReadMed-QA multi-turn medical dialogue benchmark — https://arxiv.org/abs/2603.11281
+6. AT-CXR uncertainty-aware chest X-ray triage agent — https://arxiv.org/abs/2508.19322
+7. Radiologist Copilot agentic reporting framework — https://arxiv.org/abs/2512.02814
+8. TrajOnco multi-agent multi-cancer early detection — https://arxiv.org/abs/2604.10386
