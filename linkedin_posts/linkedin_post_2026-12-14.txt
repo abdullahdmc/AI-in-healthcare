@@ -1,0 +1,21 @@
+Daily AI-in-healthcare research roundup — December 14, 2026
+
+Four new prognostic and diagnostic model papers were added today. A dual-modality deep learning model combining B-mode and color Doppler ultrasound improved junior radiologists' accuracy in distinguishing benign from malignant superficial lymphadenopathy to the level of unassisted senior radiologists. A registry-based study spanning three national spine databases and 31,908 patients developed and externally validated models for 12-month disability and pain after lumbar spinal stenosis surgery, reaching C-statistics of 0.75-0.78 for disability across Scandinavian cohorts. A SEER-based study used CatBoost with SHAP and LIME explainability to predict cancer survivability separately by disease stage for colorectal, stomach, and liver cancer. A dual-timepoint LightGBM model for sepsis-associated acute kidney injury reached AUCs of 0.839 internally and up to 0.793 externally at 48 hours, and has already been deployed as a public web-based tool.
+
+On the LLM side, COMPOSER-LLM, which adds unstructured clinical-note context to a structured sepsis model, reached 72.1% sensitivity and a 61.0% F1 score in prospective, silent-mode testing across two emergency departments, with only 0.0087 false alarms per patient-hour. A related study used LLaMA 3-8B to extract presenting signs and symptoms from roughly 104,000 sepsis admission notes across five hospitals, grouping them into seven syndromic clusters linked to multidrug-resistant infection and mortality. A scoping review of 41 studies mapped LLM use in critical care across decision support, documentation, and education, while a benchmark of eight ambient-scribe systems for SOAP note generation found dropped information, not fabricated contradictions, was the main failure mode, occurring in 8.5-24.0% of cases.
+
+In agentic AI, AgenticSum introduced an inference-time pipeline of context selection, generation, verification, and correction to reduce hallucination in clinical summarization without fine-tuning. A comparison of agentic frameworks built on GPT-4o, Gemini-2.5-Flash-Lite, and Grok-3 found all three collected structured patient histories well, though downstream diagnostic accuracy from those histories lagged behind. HeartAgent, a multi-agent cardiology diagnosis system, improved top-3 diagnostic accuracy by 20-36% over comparison methods, and clinicians using it outperformed unaided experts by 26.9% on accuracy and 22.7% on explanation quality.
+
+Across all three areas, today's studies share a common thread: measurable gains on narrow, well-defined tasks, paired with explicit caveats about external validation, failure modes, and the gap between structured task performance and downstream clinical accuracy.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Dual-modality ultrasound deep learning model for lymphadenopathy diagnosis — https://pubs.rsna.org/doi/epdf/10.1148/ryai.260131
+2. Prediction models for outcomes after lumbar spinal stenosis surgery — https://pubmed.ncbi.nlm.nih.gov/42256678/
+3. Dual-timepoint machine learning model for sepsis-associated acute kidney injury — https://pmc.ncbi.nlm.nih.gov/articles/PMC12521856/
+4. COMPOSER-LLM early sepsis prediction system — https://pmc.ncbi.nlm.nih.gov/articles/PMC12084535/
+5. LLM-based syndromic analysis of sepsis cohorts — https://pmc.ncbi.nlm.nih.gov/articles/PMC12552932/
+6. Robustness evaluation of LLM-based ambient scribes for SOAP notes — https://proceedings.mlr.press/v333/latif26a.html
+7. HeartAgent: autonomous agent system for cardiology differential diagnosis — https://arxiv.org/abs/2603.10764
+8. Comparative performance of agentic AI and physicians in clinical history taking — https://pubmed.ncbi.nlm.nih.gov/41646794/
