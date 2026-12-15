@@ -1,0 +1,21 @@
+AI in healthcare research, December 15 2026
+
+Several new prediction-model studies this week focused on chronic kidney disease and cancer imaging. A multicenter study in the Journal of the American Heart Association built a machine-learning model for incident heart failure in CKD patients that held steady across kidney function levels, unlike existing risk tools. A related ESC Heart Failure study trained an XGBoost model on more than 500 EHR-derived variables to predict worsening heart failure events and all-cause mortality in mild-to-moderate CKD, with strong calibration across subgroups. In external validation, the PRETERM-POM multimodal model for neurodevelopmental outcomes in extremely preterm newborns reached an AUC of 85.9% on an independent 104-infant cohort, close to its original 91.7%. On the imaging side, a weakly supervised deep learning model separated basal and squamous cell skin carcinomas with AUCs up to 1.0 on small external sets, a pan-cancer segmentation model averaged Dice scores above 80% across cohorts, and two NHANES-based studies used random forest and SHAP methods to flag diabetes-osteoporosis comorbidity risk in older adults.
+
+On the LLM side, a UC Davis pilot had 31 physicians draft 7,545 notes with an ambient listening AI scribe and screened them for omissions, hallucinations, and bias. A Lancet Digital Health meta-analysis of 38 studies found LLM-simplified radiology reports rated far easier for patients to understand (4.04 vs 2.16 on a 5-point scale) with a 7.2% overall error rate, and a new comparison found DeepSeek and ChatGPT each better suited to different roles in gynecologic cancer genetic counseling.
+
+In agentic AI, CareConnect reached a 91.8% task completion rate and 96.0% safety compliance automating healthcare scheduling at roughly 1/23rd the cost of manual booking, while MedScrubCrew combined stable-matching algorithms with role-based LLM agents for the same problem. Separately, new design-pattern and validation frameworks (Architecting Agentic Communities; VITAL) aim to formalize how agentic systems are built and risk-assessed for clinical trial matching and pharmaceutical operations.
+
+Across all three areas, the throughline is the same: models and agents are maturing from benchmark demonstrations toward external validation, safety guardrails, and cost accounting, though prospective clinical deployment evidence still lags behind.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Machine-learning model for incident heart failure prediction in CKD — https://doi.org/10.1161/JAHA.125.046156
+2. External validation of the PRETERM-POM multimodal prognostic model — https://pmc.ncbi.nlm.nih.gov/articles/PMC12314722/
+3. Weakly supervised deep learning for basal/squamous cell carcinoma histopathology — https://pubmed.ncbi.nlm.nih.gov/41841638/
+4. UC Davis ambient listening AI scribe note-quality pilot — https://medinform.jmir.org/2026/1/e86474
+5. LLM-simplified radiology reports systematic review and meta-analysis — https://doi.org/10.1016/j.landig.2025.100960
+6. CareConnect: Toward Trustworthy Large Language Model Agents in Healthcare — https://arxiv.org/abs/2607.05055
+7. MedScrubCrew multi-agent appointment scheduling framework — https://pmc.ncbi.nlm.nih.gov/articles/PMC12294997/
+8. VITAL framework for validating agentic AI in pharma and clinical trials — https://arxiv.org/abs/2611.22973
