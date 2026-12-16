@@ -1,0 +1,22 @@
+AI in healthcare research, December 16 2026
+
+Several new prediction-model studies this week centered on surgical and ICU risk. A multicenter retrospective study of 289 patients plus three external cohorts validated DeepENE, a deep learning model that detects extranodal extension in laryngeal and hypopharyngeal cancer on pretreatment CT, reaching an AUC of 0.93 and outperforming five board-certified head and neck specialists. In perioperative care, neural network and random forest models trained on the INSPIRE dataset predicted the need for critical postoperative interventions such as ECMO with an AUC of 0.992, while a separate multicenter study of 35,702 noncardiac surgery patients built EHR-based models for major postoperative complications, which occurred in 10.9% of the cohort. A multimodal deep learning model fusing ICU time-series data with ClinicalBERT note embeddings reached an AUROC of 0.7857 for predicting 24-hour clinical deterioration, modestly ahead of XGBoost and logistic regression baselines. Elsewhere, an externally validated deep learning model for BI-RADS breast density from ultrasound held up well on a demographically different cohort (AUROC 0.885), and a weighted LightGBM-XGBoost-CNN ensemble added SHAP and surrogate-tree explainability to cardiovascular risk prediction.
+
+On the LLM side, a benchmark called RadLE tested frontier models on 50 expert-level "spot diagnosis" imaging cases and found board-certified radiologists still far ahead of the best AI model (83% versus 30% accuracy on image-only reading), a reminder that strong exam performance doesn't always transfer to real diagnostic work. In mental health, an LLM-powered dialogue version of the Beck Depression Inventory Fast Screen reached 95.3% AUC against standard screening in a 115-person study. Two studies also tackled clinical trial paperwork: a 900-document benchmark found current LLMs still fall short on regulatory sensitivity and factual grounding for informed consent drafting, while a retrieval-augmented GPT-4.1 system improved from 81.6% to 90% accuracy reviewing consent language for data reuse after prompt optimization.
+
+In agentic AI, Sage-Med-Harness introduced an open ecosystem of over 10,000 medical components that assembles task-specific agents on demand, with assembled agents beating the best individual foundation model on a viral genomics benchmark (85.8% vs 76.0% Macro-F1). Meissa distilled frontier multimodal medical agent behavior into a 4B-parameter model that runs fully offline, matching proprietary agents on 10 of 16 benchmark settings with over 25x fewer parameters. ICUGuardian, a five-sub-agent system for continuous ICU monitoring, raised intervention recall from 54.1% to 78.7% and cut alert volume by 43.9% versus a single-agent baseline, and a voice-based conversational agent for medication reconciliation reached 98.3% accuracy extracting prescription details from patient conversations.
+
+Across all three areas, the pattern holds: new models increasingly report external validation and head-to-head comparisons against specialists or simpler baselines, while agentic systems are shifting from one-shot demonstrations toward continuous, auditable, and resource-efficient deployments.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. DeepENE deep learning model for extranodal extension detection in laryngeal/hypopharyngeal cancer — https://doi.org/10.1148/radiol.250332
+2. Machine learning for predicting critical postoperative interventions (INSPIRE dataset) — https://periop.jmir.org/2026/1/e65327
+3. Multimodal deep learning for early ICU deterioration prediction — https://arxiv.org/abs/2603.14719
+4. Radiology's Last Exam (RadLE) benchmark of AI models vs radiologists — https://arxiv.org/abs/2509.25559
+5. AI-based interactive LLM depression screening (BDI-FS-GPT) — https://formative.jmir.org/2026/1/e78401
+6. InformBench: compliance and factuality of LLMs for consent document generation — https://academic.oup.com/jamia/article/33/3/563/8304363
+7. Sage-Med-Harness co-evolving medical agent ecosystem — https://arxiv.org/abs/2612.02356
+8. Meissa: offline multi-modal medical agentic intelligence — https://arxiv.org/abs/2603.09018
+9. ICUGuardian proactive multi-agent ICU monitoring — https://arxiv.org/abs/2611.37906
