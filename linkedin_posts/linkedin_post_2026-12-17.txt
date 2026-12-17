@@ -1,0 +1,22 @@
+AI in healthcare research, December 17 2026
+
+Several new prediction-model studies this week focused on risk stratification from routine clinical and administrative data. E-NUTRIC, a stacking ensemble of logistic regression, random forest, XGBoost, and LightGBM built from the first 24 hours of ICU admission data, reached an AUROC of 0.875 for early nutritional risk, well ahead of the traditional mNUTRIC score (0.635). A domain-structured ensemble that models patient, surgery, and anesthetics factors separately before combining them reached an AUROC of 0.899 for predicting postoperative delirium, holding up at 0.915 on temporal validation. In oncology, a CatBoost model outperformed TNM staging alone for colorectal cancer recurrence and mortality in a 7,253-patient multicenter cohort (AUCs of 0.91 and 0.83), a fused MRI-radiomics-plus-clinical model improved preoperative T-stage prediction in 968 rectal cancer patients, and a random survival forest radiomics model reached a 1-year disease-free survival AUC of 0.88 for cervical cancer recurrence. A separate EHR-based study using data from 4.3 million US veterans found that time-varying XGBoost and random forest models, enhanced with social and behavioral risk factors, improved prediction of first-episode homelessness by 15-30% in PR-AUC.
+
+On the LLM side, ProbMedTOD paired a patient-specific Bayesian network with small language models for automated history-taking, outperforming LLM-only and retrieval-based baselines on diagnostic belief tracking. In medical licensing exams, GPT-4o and OpenAI o1 scored 89.8% and 92.6% respectively on Spain's 2024 medical specialty access exam, both below specialist consensus (94.3%) but far above the average human candidate (56.6%). A more cautionary note came from obstetrics and gynecology: ChatGPT, Gemini, and Copilot produced more concise patient education materials than existing ACOG and UpToDate text, but often used more complex vocabulary, and none reliably reached the recommended sixth-grade readability level.
+
+In agentic AI, BioWSP had LLM agents write biomedical model weights directly rather than training them, with agents built on Claude Opus 5.5 and GPT-6 Astra outperforming expert rules across 74 tasks in 24 biomedical domains. TeleMedBench, a tougher end-to-end test of telemedicine consultation agents, found no tested model configuration exceeded a 25% overall pass rate once clinical decisions, consultation quality, and tool use were all scored together. MedUIGym showed that current vision-language agents still struggle to operate EHR interfaces through screenshots across 15,739 clinical GUI tasks, though reinforcement-learning training improved generalization. A hierarchical multi-agent framework for gastrointestinal tumor board decisions, tested on 2,174 cancer cases, outperformed a monolithic single-model baseline on an expert evaluation score, while BioMed Harness demonstrated a traceable multi-agent workflow for liquid-biopsy biomarker discovery without claiming clinical validity.
+
+Across all three areas, a consistent theme is comparison against a credible baseline, whether that is a conventional clinical score, specialist performance, or a single-model system, and agentic systems in particular are still being measured against demanding, multi-criteria success bars rather than one-shot accuracy alone.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. E-NUTRIC stacking ensemble for ICU nutritional risk prediction — https://medinform.jmir.org/2026/1/e77872
+2. Domain-structured ensemble for perioperative outcome prediction — https://arxiv.org/abs/2608.08920
+3. Machine learning vs TNM staging for colorectal cancer recurrence/mortality — https://www.preprints.org/manuscript/202603.0700
+4. ProbMedTOD Bayesian-network-guided dialogue system for patient history taking — https://arxiv.org/abs/2611.24535
+5. GPT-4o and OpenAI o1 on the Spanish medical specialty access exam — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12795474/
+6. AI-generated patient education material readability in gynecology — https://pubmed.ncbi.nlm.nih.gov/40578780/
+7. BioWSP: LLM agents as weight-space programmers for biomedical ML — https://arxiv.org/abs/2612.10537
+8. TeleMedBench: evaluating clinical agents in interactive online consultations — https://arxiv.org/abs/2611.38796
+9. MedUIGym: GUI agents for clinical workflows — https://arxiv.org/abs/2611.30983
