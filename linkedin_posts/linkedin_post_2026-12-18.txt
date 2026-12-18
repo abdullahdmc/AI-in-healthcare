@@ -1,0 +1,20 @@
+Today in AI and healthcare research
+
+Several new studies this week add to the evidence on machine-learning risk and diagnostic models. A deep learning model trained on roughly 200,000 ECGs (ECG-CAC) estimated coronary artery calcium burden non-invasively, reaching an AUROC of 0.741 for any calcification and 0.837 for severe calcification, and reclassified cardiovascular risk beyond standard risk equations. A multiomics deep learning framework (CardiOmicScore) used UK Biobank proteomic and metabolomic data to predict six cardiovascular diseases up to 15 years before onset, with C-indices of 0.64-0.82 depending on the omics layer and outcome. A transformer-based model for stroke severity from diffusion MRI (TRACT-NET) was cross-validated on 273 patients and externally validated on 1,106, while a multimodal retinal-imaging model for chronic kidney disease reached an AUC of 0.880 in a Korean cohort of 7,028 and 0.722 on external UK Biobank validation.
+
+On the LLM side, a benchmark of 16 large language models against nurse-assigned triage levels across 16,107 emergency department encounters found only weak-to-moderate agreement (kappa 0.18-0.75) and consistent over-triage and overconfidence. In hepatocellular carcinoma, LLM treatment recommendations matched physician decisions only 27-33% of the time in a national registry study, while a domain-specific LLM for drug-drug interaction detection flagged interactions with 93.6% accuracy, ahead of pharmacist review at 85.9%.
+
+Agentic systems continue moving into research support roles. MedCheckpoint, a multi-agent system for postmarketing pharmacovigilance, outperformed coding-agent baselines on a 54-question benchmark over a simulated 2.7-million-patient EHR dataset with no misleading answers on built-in trap questions. GEMA-Score, a four-agent radiology report evaluator, reached the highest correlation yet with expert human judgment (Kendall's tau 0.69), and a new ICU reasoning benchmark (RealICU) found that even a memory-augmented agent still showed safety failures across 930 physician-labeled decision windows.
+
+Across all three areas, the pattern is consistent: technical performance is improving, but agreement with clinicians and safety margins in high-stakes settings remain the open problem.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. ECG-based deep learning score for coronary calcium and cardiovascular risk — https://pubmed.ncbi.nlm.nih.gov/41723484/
+2. TRACT-NET: deep learning stroke severity classification from diffusion MRI — https://pubmed.ncbi.nlm.nih.gov/41792351/
+3. Benchmarking 16 LLMs on emergency department triage — https://www.researchsquare.com/article/rs-9727564
+4. LLM treatment recommendation concordance in hepatocellular carcinoma — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12799000/
+5. MedCheckpoint: multi-agent LLM system for pharmacovigilance — https://doi.org/10.64898/2026.11.10.26367711
+6. GEMA-Score: multi-agent radiology report evaluation — https://ojs.aaai.org/index.php/AAAI/article/view/38302
+7. RealICU: benchmark for long-context ICU reasoning agents — https://arxiv.org/abs/2605.13542
