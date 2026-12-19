@@ -1,0 +1,19 @@
+Daily AI-in-healthcare research roundup
+
+Two new studies this week add to the evidence on machine learning risk and mortality models. The AHA's PREVENT cardiovascular risk equations held up well in a real-world electronic health record cohort, showing strong discrimination (C-index approximately 0.75-0.77) for 5-year cardiovascular disease risk, though the model modestly underestimated risk when key data were missing. Separately, a multicohort framework trained on harmonized aging-cohort data from China, Europe, and the US (CHARLS, SHARE, HRS) tested whether a mortality-prediction model built in one population generalizes to another; XGBoost was the strongest of 11 algorithms compared, with an average AUC of 0.798 across the three cohorts.
+
+On the large language model side, five new studies looked at where LLMs help and where they still fall short in clinical use. A comparison of ChatGPT 5.1 and DeepSeek V3.2 on 120 real low-back-pain cases found diagnostic accuracy improved sharply with structured clinical input (ChatGPT 5.1: 35.0% to 87.5%; DeepSeek V3.2: 48.3% to 76.7%), though both models still missed inflammatory conditions and metastatic spinal tumors. A trial of GPT-4o-generated discharge summaries at five London hospitals found reviewers approved AI-drafted summaries with little or no editing more often than clinician-written ones (92.2% vs 70.0%). Other studies tested LLMs for extracting patient goals from portal messages, delivering a single-session behavioral activation intervention for depression, and structuring medical history-taking prompts, with mixed but generally improving results as prompting became more deliberate.
+
+On the agentic side, one new study proposed a multi-agent LLM pipeline for self-harm risk screening, using separate "Worker," "Risk," and "Legal" agents with adaptive sampling instead of simple majority voting. On a benchmark dataset, this reduced the false-positive rate to 0.095, compared with 0.159 for a single-agent model.
+
+Across all three areas, the common thread remains the same: performance gains are real and measurable, but they depend heavily on structure - better prompts, better data harmonization, better agent coordination - rather than on model scale alone.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Performance of PREVENT Cardiovascular Risk in Electronic Health Record-Based Clinical Practice — https://doi.org/10.1001/jamanetworkopen.2026.6838
+2. A Multicohort Machine Learning Framework to Predict Mortality in Elderly Patients With Heart Disease — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12759112/
+3. Performance of DeepSeek V3.2 and ChatGPT 5.1 in Musculoskeletal Triage and Differential Diagnosis of Outpatients With Low Back Pain — https://jmir.org/2026/1/e92315
+4. Clinician Acceptance of Large Language Model-Generated Discharge Summaries — https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856756
+5. Large Language Models for Identifying Patient Goals and Preferences in Patient Portal Messages — https://medinform.jmir.org/2026/1/e96744
+6. Reliable Self-Harm Risk Screening via Adaptive Multi-Agent LLM Systems — https://arxiv.org/abs/2604.22154
