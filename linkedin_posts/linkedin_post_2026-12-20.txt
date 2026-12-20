@@ -1,0 +1,21 @@
+AI in healthcare research: December 20 update
+
+New prognostic and risk-prediction work this week spans several cancers and conditions. An XGBoost-Cox model trained on the 25,775-patient MSK-MET metastatic cancer dataset reached a concordance index of 0.70, versus 0.66 for a traditional Cox model, with SHAP analysis pointing to metastatic site count and tumor mutational burden as leading risk factors. In hospitalized breast cancer patients (n=4,242), a random forest model predicting adverse outcomes reached roughly 88.7% accuracy and an AUC near 0.88-0.90. A stacking ensemble (XGBoost, LightGBM, CatBoost) built on baseline blood transcriptomics from 390 Parkinson's Progression Markers Initiative participants predicted 12-month motor progression, with baseline motor severity as the dominant feature. In critical care, a GRU-D++ deep learning model outperformed the standard SWIFT score for 7-day ICU readmission or death, reaching an AUROC of 0.80 internally and 0.76 on external validation. A new nomogram for postoperative malnutrition risk in cervical cancer estimated roughly 40% incidence across eight predictors.
+
+On the language-model side, a two-stage study of LLM-generated patient-centered radiology reports found consistent readability gains across models, with DeepSeek-R1 performing best. A comparative evaluation of five LLMs for colonoscopy preparation dialogues found closed-weight models more correct than open-weight ones, though all models produced some harmful errors from misinterpreted instructions. A separate study testing GPT-4o and Gemini-2.5 Pro on Alzheimer's and chest X-ray decision tasks found text-only inputs consistently outperformed multimodal ones, suggesting current models don't yet ground vision reliably. A scoping review of 71 studies also flagged how inconsistent human-evaluation methods for clinical LLMs remain.
+
+In agentic AI, a recursive self-improving agent for molecular discovery nearly doubled antibiotic screening hit rates versus an expert-led workflow (15.9% vs. 8.7%), while an agentic reasoning system over longitudinal myeloma records reached 79.6% concordance with expert consensus, ahead of standard retrieval-augmented baselines. A self-evolving research agent, HealthFlow, introduced a new benchmark for autonomous EHR data analysis.
+
+Across all three areas, the pattern is similar: classical and ensemble ML models keep edging up prediction accuracy on well-defined clinical questions, while LLM- and agent-based systems show clear promise on open-ended tasks but still need work on reliability, multimodal grounding, and harm reduction before unsupervised clinical use.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech #DigitalHealth
+
+Sources:
+1. Explainable AI for predicting mortality risk in metastatic cancer (XGBoost-Cox, MSK-MET dataset) — https://cancer.jmir.org/2026/1/e74196
+2. Predicting adverse prognostic outcomes in hospitalized breast cancer patients — https://doi.org/10.1186/s12911-026-03402-7
+3. AI-driven predictions of readmission and mortality in critical care (GRU-D++) — https://www.mdpi.com/2075-4418/16/6/874
+4. Multidimensional evaluation of LLMs in radiology report readability — https://pubmed.ncbi.nlm.nih.gov/41922696/
+5. Correctness, harmfulness, and diversity of LLMs for colonoscopy preparation assistance — https://ai.jmir.org/2026/1/e88581
+6. Why text prevails: vision may undermine multimodal medical decision making — https://arxiv.org/abs/2512.13747
+7. MoLRSI: a recursive self-improving AI agent for molecular discovery — https://arxiv.org/abs/2610.39714
+8. Agentic clinical reasoning over longitudinal myeloma records — https://arxiv.org/abs/2604.24473
