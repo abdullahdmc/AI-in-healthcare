@@ -1,0 +1,19 @@
+Daily AI-in-healthcare research roundup
+
+Today's screening surfaced eight new machine-learning prognostic, diagnostic, and risk-prediction studies. A GUARDIAN-P random survival forest for diabetic patients with heart failure with preserved ejection fraction reached an AUC of 88.2% in training and 79.8% on external validation across 729 patients. An explainable XGBoost/SHAP model predicting survivability in metastatic cancer, trained on 25,775 patients across 27 tumor types, showed how much performance varies by site: AUC 0.88 for prostate cancer versus just 0.68 for pancreatic cancer. A soft tissue sarcoma recurrence model (188 patients) matched established nomograms with a C-index of 0.79, while a colorectal-malignancy triage model built on routine labs from 1,604 colonoscopy patients reached ROC-AUC 0.734 with a 99.3% negative predictive value, positioning it as a rule-out rather than rule-in tool. Other additions included a multimodal deep-learning model for oropharyngeal carcinoma outcomes, a CT radiomic nomogram for ovarian cancer survival (AUC 0.735), a nationwide Korean stroke-registry model for functional outcome, and a hybrid XGBoost-plus-deep-learning ensemble for early diabetes detection.
+
+On the LLM side, a scoping review in JMIR Mental Health examined large language models in substance use disorder research and care, screening 675 studies down to 12 that met inclusion criteria. GPT-family models appeared in 10 of the 12, often paired with Llama or Mistral, and the authors concluded the evidence base remains fragmented and unevenly evaluated.
+
+In agentic AI, a new arXiv benchmark called DoctorGym pushes back on how clinical agents are typically tested. Rather than handing an agent a pre-assembled patient chart, it requires autonomous diagnostic inquiry and verified order execution across 19,297 instances drawn from 4,888 patient cases, using three different EHR interfaces, arguing that prior benchmarks leak answers by giving agents the complete picture upfront.
+
+Together, these studies point to a field maturing past raw accuracy claims toward harder questions: how models perform across subgroups, how agents are tested under realistic constraints, and how thin the evidence base still is for patient-facing LLM tools.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech #DigitalHealth
+
+Sources:
+1. Machine learning-based prediction of mortality and hospitalization in diabetic patients with HFpEF: the GUARDIAN-P risk score — https://doi.org/10.1093/ehjdh/ztag083
+2. Explainable AI for predicting mortality risk in metastatic cancer (MSK-MET dataset) — https://cancer.jmir.org/2026/1/e74196
+3. Diagnostic triage model for colorectal malignancy using XGBoost and routine lab parameters — https://www.wjgnet.com/1948-5204/full/v18/i9/121970.htm
+4. Machine learning-based recurrence and survival prediction in upper extremity soft tissue sarcoma — https://doi.org/10.1002/jso.70422
+5. Large Language Models in Drug-Related Substance Use Disorder Research and Care: Scoping Review — https://mental.jmir.org/2026/1/e92712
+6. DoctorGym: Benchmarking Clinical Agents From Autonomous Diagnostic Inquiry to Verified Order Execution — https://arxiv.org/abs/2612.03266
