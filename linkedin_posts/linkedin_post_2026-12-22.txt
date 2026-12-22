@@ -1,0 +1,22 @@
+Daily AI-in-healthcare research roundup
+
+Today's screening surfaced eight new machine-learning prognostic, diagnostic, and risk-prediction studies. A BMC Medical Informatics and Decision Making paper built random forest and logistic regression models predicting adverse outcomes in 4,242 hospitalized breast cancer patients (88.7% accuracy), with SHAP flagging metastasis as the dominant risk factor. A JMIR meta-analysis of 68 studies found ML can predict poststroke mortality reasonably well but flagged widespread risk-of-bias and validation gaps. In the ICU, a LightGBM model trained on nearly 10,000 patients gave dynamic 48-hour mortality predictions (AUROC 0.859), while a 197-patient study of carbapenem-resistant bloodstream infections flagged coagulopathy and septic shock as top mortality predictors. Other additions covered lymphoma survival, Parkinson's diagnosis via multimodal CNN, and clinical trial operational-success forecasting (F1 0.91-0.93).
+
+On the LLM side, six studies ranged from mental health to rare disease diagnosis. A JMIR Mental Health scoping review found rapid growth in LLM mental health applications but a persistent gap to clinical deployment. Two studies tackled automated depression/anxiety screening from patient text. A retrieval-augmented system, MECR-RAG, beat a prompt-only baseline on emergency triage agreement with nurses (QWK 0.902 vs 0.801) with the lowest harm index of those compared. LA-MARRVEL, an LLM reranker for gene prioritization, lifted rare disease diagnostic accuracy to about 78% Recall@1 versus 50% or less for established tools.
+
+In agentic AI, seven new systems pushed toward autonomous research and hospital operations. "Towards a Medical AI Scientist" introduced a three-mode framework for end-to-end medical AI discovery, with outputs judged as approaching accepted-conference quality. AutoScientists, a decentralized multi-agent system, reached a 74.4% mean leaderboard percentile across 24 biomedical ML tasks. MetaRigor and PARIS automated meta-analysis (F1 77%) and PRISMA-guided systematic reviews respectively, and a new survey of "AI hospitals" proposed Integration Readiness Levels for clinical multi-agent systems.
+
+Together, today's batch leans toward infrastructure and evaluation: benchmarks testing what agents can do unsupervised, reviews cataloguing how thin the evidence base still is, and risk models reaching into less-studied corners like trial operations and rare disease genetics.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech #DigitalHealth
+
+Sources:
+1. Predicting adverse prognostic outcomes in hospitalized breast cancer patients: risk model — https://scholar.xjtu.edu.cn/en/publications/predicting-adverse-prognostic-outcomes-in-hospitalized-breast-can/
+2. Predictive Value of Machine Learning for Poststroke Mortality Risk: Systematic Review and Meta-Analysis — https://pubmed.ncbi.nlm.nih.gov/41926763/
+3. Dynamic 48-Hour Mortality Prediction During an ICU Stay — https://pubmed.ncbi.nlm.nih.gov/41094092/
+4. Large Language Models and Their Applications in Mental Health: Scoping Review — https://mental.jmir.org/2026/1/e88057
+5. Multi-Evidence Clinical Reasoning With Retrieval-Augmented Generation for Emergency Triage — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12887567/
+6. LA-MARRVEL: LLM Reranker for Rare Disease Diagnosis — https://arxiv.org/abs/2511.02263
+7. Towards a Medical AI Scientist — https://arxiv.org/abs/2603.28589
+8. AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation — https://arxiv.org/abs/2605.28655
+9. LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals — https://aclanthology.org/2026.acl-long.2123/
