@@ -1,0 +1,21 @@
+AI in Healthcare: Daily Research Roundup — December 23, 2026
+
+Two new machine-learning models added this week focus on risk stratification and rare-disease diagnosis. A JMIR Medical Informatics study built an explainable machine-learning nomogram to predict in-hospital major adverse renal and cardiovascular events in patients with both acute myocardial infarction and chronic kidney disease, reaching an external-validation AUC of 0.873 using just six LASSO-selected variables. Separately, a knowledge-graph framework called KPI, accepted to ICDE 2026, predicts diseases from patient-reported information alone by matching patients to disease prototypes built from authoritative medical descriptions, reporting a hit@1 of 0.8808 and AUC of 0.8932 on a rare-disease ("long-tail") category where conventional classifiers typically struggle.
+
+On the LLM side, three new papers center on benchmarking clinical reasoning rather than deploying it. DiagTrace tests whether LLMs can reconstruct a documented diagnostic path through interactive information-seeking, using 510 PubMed Central case reports across eight specialties. ClinTRACE, built from live multi-expert physician discussions, found that even a leading model reaching 76.7% top-5 diagnostic accuracy across 11 LLMs managed only 33.3% reasoning comprehensiveness — a reminder that getting the right answer and showing complete reasoning are different capabilities. A third study showed that small LLMs fine-tuned on guideline-derived data can outperform much larger models prompted one-shot, using the Sepsis-3 criteria as a test case.
+
+Four new agentic systems were logged this week. SEMA-RAG splits medical question-answering across three specialist agents and improved the strongest baseline by 6.46 accuracy points on average across five benchmarks. A multi-agent referral framework (MASGR) uses four "doctor" agents plus an arbitration agent to route patients to the correct department. RECITE, an agentic literature-discovery system, surfaced 44 evidence-based clinical-trial eligibility-criteria revisions with substantial agreement (kappa 0.694) against domain experts. And DrugMCTS, combining five collaborating agents with Monte Carlo Tree Search, let a 7B-parameter model outperform DeepSeek-R1 by over 20% on drug-repositioning benchmarks without fine-tuning.
+
+Across all three areas, the common thread this week is evaluation maturity: new benchmarks are increasingly measuring reasoning quality and provenance, not just top-line accuracy, across diagnostic, prognostic, and agentic systems alike.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech #DigitalHealth
+
+Sources:
+1. Explainable ML nomogram for AMI+CKD adverse event prediction — https://medinform.jmir.org/2026/1/e96654
+2. KPI: knowledge-graph rare-disease prediction (ICDE 2026) — https://arxiv.org/abs/2512.08261
+3. ClinTRACE: longitudinal clinical reasoning benchmark — https://arxiv.org/abs/2612.29148
+4. DiagTrace: interactive diagnostic benchmark — https://arxiv.org/abs/2611.22009
+5. Guideline-based medical reasoning in LLMs (Sepsis-3) — https://arxiv.org/abs/2512.03838
+6. SEMA-RAG: self-evolving multi-agent medical reasoning — https://arxiv.org/abs/2605.17101
+7. RECITE: agentic eligibility-criteria revision discovery — https://arxiv.org/abs/2610.41368
+8. DrugMCTS: multi-agent + MCTS drug repositioning — https://arxiv.org/abs/2507.07426
