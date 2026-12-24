@@ -1,0 +1,22 @@
+AI in Healthcare: Today's Research Roundup
+
+New machine learning prognostic and risk models continue to narrow in on specific clinical decisions. A gradient-boosted model for hepatocellular carcinoma (the LCRN Index) reached external-validation AUCs of 0.79, 0.77, and 0.75 at one, three, and five years, edging out standard staging tools like ALBI and BCLC. A 13-gene model for rectal carcinoma, built by testing 101 combinations of ten ML algorithms, predicted response to neoadjuvant chemoradiotherapy, while a deep learning histopathology marker for colorectal cancer (DoMore-v1-R-CRC), validated across five cohorts and 3,365 patients, reported a hazard ratio of 3.70 for cancer-specific survival with more than fivefold lower inconsistency across scanners than prior approaches. A multimodal pipeline for Alzheimer's disease progression reached a concordance index of 0.92, and a deep learning model reading carotid ultrasound video outperformed hypertension itself as a predictor of long-term cardiovascular risk.
+
+On the LLM side, real-world evaluations are tempering expectations. A prospective emergency department trial of the SHAKED decision-support system judged 99 of 100 sampled outputs clinically appropriate, yet clinician adoption fell from 68% to 30% as workload rose, with no difference in length of stay. A separate pilot found LLM accuracy on clinical decision support dropped up to 18% from simple to complex cases. More encouragingly, a hybrid LLM-plus-rules-engine system for colonoscopy surveillance intervals reached 93-94% guideline concordance, and an LLM-based chart-review summarization tool let physicians answer patient questions about as accurately as with full chart review (88.0% vs 86.4%).
+
+In agentic AI, orchestration is emerging as a recurring advantage. One study found an orchestrated multi-agent system held 65.3% accuracy at 80 simulated clinical tasks, versus 16.6% for a single agent, while cutting token use up to 65-fold. A four-agent psychiatric screening framework reached 87.8% concordance with expected outcomes across 1,350 simulated interviews, and a medical-education multi-agent simulator followed scripted cases 92% of the time, though it sometimes pre-empted students' own reasoning. Larger-scale proposals, including a multi-agent clinical trial operations framework and a multi-agent "Virtual Biotech" that used over 37,000 agents to annotate outcomes from nearly 56,000 trials, point toward agentic systems taking on more of the operational and research workload.
+
+Across all three areas, the throughline is the same: these systems increasingly perform well on narrow, well-specified tasks, but adoption, workload resilience, and real-world reliability remain the open questions standing between promising results and routine clinical use.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #DigitalHealth #HealthTech
+
+Sources:
+1. Liver Cancer Risk predictioN (LCRN) Index for hepatocellular carcinoma — https://pubmed.ncbi.nlm.nih.gov/42311172/
+2. Deep learning colorectal cancer death prediction from histopathology (DoMore-v1-R-CRC) — https://arxiv.org/abs/2612.34526
+3. Deep learning carotid ultrasound cardiovascular risk marker — https://arxiv.org/html/2602.17321
+4. Prospective LLM clinical decision support trial in the emergency department (SHAKED) — https://pubmed.ncbi.nlm.nih.gov/42618632/
+5. LLM-based clinical decision-support system for colonoscopy surveillance intervals — https://pubmed.ncbi.nlm.nih.gov/42218968/
+6. Verifiable LLM summarization of EHRs for chart review — https://pubmed.ncbi.nlm.nih.gov/43024780/
+7. Orchestrated multi-agent AI sustaining accuracy under clinical-scale workloads — https://pubmed.ncbi.nlm.nih.gov/40894146/
+8. Multi-agent LLM framework for structured psychiatric screening — https://pubmed.ncbi.nlm.nih.gov/42946723/
+9. The Virtual Biotech: multi-agent AI framework for therapeutic discovery and development — https://pubmed.ncbi.nlm.nih.gov/41808990/
