@@ -1,0 +1,23 @@
+AI in healthcare research roundup — December 26, 2026
+
+ML/DL prognostic, diagnostic and prediction models: Three new studies today. An interpretable MRI-based deep learning model for Alzheimer's risk screening reached an AUC of 0.913 and 95.2% sensitivity, flagging 90.5% of high-risk individuals two to three years before clinical diagnosis, with risk scores tracking plasma p-tau217 and revealing distinct disease subtypes. A visit-level contrastive transformer trained on population-scale hospital admission histories outperformed a conventional comorbidity index across most disease categories by encoding the timing and pace of diagnosis accumulation rather than just a cross-sectional count, with the largest gains in mental and metabolic disorders. A methods paper on Huntington disease showed that naive evaluation of existing time-to-diagnosis risk models, without correcting for right-censoring rates above 80%, can mislead comparisons of which model actually stratifies risk best.
+
+LLMs in healthcare: Seven new studies, most focused on evaluation rather than deployment. A blinded clinician-rating experiment found LLM-generated therapist responses in a simulated internet-based CBT session scored higher on empathy than human therapists' (4.31 vs 4.08) and were judged comparable in overall quality, though raters still spotted the human-written replies more reliably. On the medical-exam front, four separate benchmarking efforts told a consistent story: performance varies widely by model and question type, a 47-billion-parameter mixture-of-experts model beat a 671-billion-parameter dense model on Chinese medical exams, Grok led a five-model USMLE Step 1 comparison, and a new "MedEvalArena" benchmark has models generate and peer-judge each other's board-style questions to fight benchmark saturation. A worldwide systematic review and network meta-analysis pooling 120 evaluations across ten exam systems and nine languages underscored how inconsistent study methodology still is in this space.
+
+Agentic AI in medicine and health research: Three new systems. NOVA, an agentic histopathology framework built on 49 tissue-analysis tools, outperformed coding-agent baselines on a 90-question pathologist-verified benchmark and linked tumor morphology to clinically relevant molecular subtypes in breast cancer. A proof-of-concept patient-trial matching system used a DeepSeek reasoning model to generate transparent, auditable eligibility assessments directly from EHR data, though it doesn't yet factor in location or recruitment status. And a multi-agent hypothesis-generation framework with separate Researcher, Reviewer and Moderator LLM agents proposed a drug combination that was experimentally validated in vitro to significantly reduce amyloid aggregation — a rare case of agentic output reaching the wet lab.
+
+Taken together, today's crop leans more toward rigorous benchmarking and evaluation than toward new deployed tools, a reminder that measuring these systems honestly is still catching up with building them.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Deep Learning for AD Risk Screening and Progression Prediction — https://www.deepdyve.com/lp/pmc/deep-learning-for-ad-risk-screening-and-progression-prediction-u4ADR0S6mq
+2. Sequence models reveal diagnosis accumulation pathways beyond comorbidity burden in population-scale hospital data — https://arxiv.org/pdf/2605.30962
+3. Accounting for Heavy Censoring in Evaluating the Risk Stratification Abilities of Existing Models for Time to Diagnosis of Huntington Disease — https://arxiv.org/pdf/2511.03596
+4. Large Language Models as a New Tool for Therapists in Internet-Based Cognitive Behavioral Therapy: Blinded Clinician Rating Pilot Experiment — https://mental.jmir.org/2026/1/e96835
+5. 47B Mixture-of-Experts Beats 671B Dense Models on Chinese Medical Examinations — https://arxiv.org/abs/2511.21701
+6. Performance of 5 AI Models on United States Medical Licensing Examination Step 1 Questions: Comparative Observational Study — https://ai.jmir.org/2026/1/e76928
+7. Medical Reasoning in Large Language Models: Development and Evaluation of the MedEvalArena Benchmark — https://www.jmir.org/2026/1/e96885
+8. NOVA: An Agentic Framework for Automated Histopathology Analysis and Discovery — https://arxiv.org/abs/2511.11324
+9. Toward an AI Reasoning-Enabled System for Patient-Clinical Trial Matching — https://arxiv.org/pdf/2512.08026
+10. Multi-Agent Large Language Models for Biomedical Hypothesis Generation in Drug Combination Discovery — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12933718/
