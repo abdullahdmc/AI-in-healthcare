@@ -1,0 +1,22 @@
+AI in healthcare research roundup — December 27, 2026
+
+ML/DL prognostic, diagnostic and prediction models: Six new studies today, several in risk scoring for discharge and readmission. A random survival forest model for transthyretin amyloid cardiomyopathy, validated across Swiss and Vienna registries (about 850 patients), reached a C-index of 0.72-0.77 and beat existing Mayo Clinic and National Amyloidosis Centre staging systems by 2-10 points. A new composite ICU score (WOScore) predicting readmission or in-hospital death after ICU discharge hit an AUC of 0.845-0.886, with a cutoff of 20 giving 88.1% sensitivity and 73.0% specificity. Separately, a five-hospital, 1,899-patient model for 30-day readmission in elderly diabetes-plus-heart-failure patients followed TRIPOD guidance and shipped with a web calculator, while an XGBoost model for acute pancreatitis outcomes, externally validated on MIMIC and eICU, beat standard clinical scores (SIRS, BISAP, APACHE). Two nomogram studies rounded things out: one for postinfectious bone loss after spinal infection (48.9% incidence; osteoporosis odds ratio 7.345) and one for acute kidney injury in diabetic nephropathy (C-index 0.768).
+
+LLMs in healthcare: Eight new studies, with a notable cluster on reliability rather than raw capability. A review of 11 foundation models across seven hallucination tasks found general-purpose models hallucination-free far more often than medical-specialized ones (median 76.6% vs 51.3%), and a related benchmark, MedHallu, showed models struggle most to catch "hard" hallucinations that closely mimic correct answers. On the deployment side, Mayo Clinic's "Daily Dose" tool automates daily patient summaries and trial-matching emails for radiation oncologists across three campuses, and a JAMIA study found ambient AI scribes measurably reduced clinician cognitive load. Other new entries covered RAG-based medical QA, fine-tuning for reliable QA, and a retrospective MKSAP-19 cardiology benchmark where GPT-4 outperformed GPT-3.5 and PubMedGPT.
+
+Agentic AI in medicine and health research: Five new systems. MALADE, a multi-agent, RAG-based pharmacovigilance pipeline, hit an AUC of 0.90 extracting adverse drug events from FDA label text. BioDisco and Kosmos both push into autonomous discovery: BioDisco iteratively generates and critiques novel biomedical hypotheses via knowledge-graph search, while Kosmos, a general-purpose "AI scientist," had independent scientists rate about 79% of its report statements accurate, with one 20-cycle run estimated to match roughly six months of human research time. Rounding things out, a cancer-focused multi-agent evidence-synthesis system (M-Reason) and a new Journal of Biomedical Informatics survey map where agentic healthcare AI stands today.
+
+Across all three areas, today's additions skew toward rigor — external validation, hallucination auditing, and benchmarking — over flashy new capability claims.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Machine Learning-Driven Risk Prediction Model in Transthyretin Amyloid Cardiomyopathy — https://doi.org/10.1001/jamacardio.2026.3496
+2. ICU Readmission and In-Hospital Mortality Rates for Patients Discharged from the ICU: The Worse Outcome Score (WOScore) — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12565189/
+3. Utilizing machine learning models for predicting outcomes in acute pancreatitis — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12247377/
+4. Medical Hallucinations in Foundation Models and Their Impact on Healthcare — https://arxiv.org/abs/2503.05777
+5. The Daily Dose: Workflow-Integrated Large Language Model Automation for Clinical Summarization and Trial Identification in Radiation Oncology — https://arxiv.org/abs/2605.26346
+6. The impact of artificial intelligence scribes on physician and advanced practice provider cognitive load and well-being — https://pubmed.ncbi.nlm.nih.gov/41691654/
+7. MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance — https://arxiv.org/abs/2408.01869
+8. Kosmos: An AI Scientist for Autonomous Discovery — https://arxiv.org/abs/2511.02824
+9. BioDisco: Multi-agent hypothesis generation with dual-mode evidence, iterative feedback and temporal evaluation — https://arxiv.org/abs/2508.01285
