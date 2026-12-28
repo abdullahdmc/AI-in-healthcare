@@ -1,0 +1,20 @@
+Daily AI-in-healthcare research roundup — December 28, 2026
+
+New prognostic and diagnostic model studies today centered on pancreatic cancer detection. A Lancet Oncology multi-institutional study (PANORAMA) found an AI system reached an AUROC of 0.92 versus 0.88 for 68 pooled radiologists reading routine contrast-enhanced CT, with about 38% fewer false positives. A companion open-source system, ePAI, localized small (under 2cm) pancreatic tumors with 91.5% sensitivity and 88.0% specificity on external validation, and identified cancers on prediagnostic scans a median of 347 days before clinical diagnosis that radiologists had missed. A separate Cancer Discovery study prospectively validated a cell-free DNA-based model for early pancreatic cancer detection. Elsewhere, a nomogram for predicting acute kidney injury after cardiac surgery showed strong internal performance (AUC 0.88) but external validation fell to 0.69, and a cirrhosis risk-stratification model combining Random Forest, SVM, and logistic regression reached an AUC of 0.835.
+
+On large language models, a benchmarking study found GPT-5 outperforming GPT-4 and GPT-4o on biomedical NLP tasks, reaching 94.1% accuracy on MedQA. Several groups focused on automating medical coding: fine-tuning Llama-3-70B on synthetic clinical data lifted CPT coding F1 from 0.193 to 0.736, a population-scale coding model trained on 1.8 million Danish patients reached 71.8% micro-F1 and flagged systematic under-coding of conditions like suicide-related behaviors, and a human-in-the-loop system (CPTCoder) reached 0.61 micro-F1 on CPT prediction while keeping coders in the review loop. A separate randomized study found a Gemini-based visit-preparation agent improved patients' self-reported readiness for clinical visits.
+
+In agentic AI, a new analysis of agentic ICD coding systems found they handle rare codes well but struggle with multi-step guideline-following on injury codes, while a four-agent RAG-based coding system improved micro-F1 by 3-13% over LLM baselines. In drug discovery, several multi-agent frameworks — MADD, PharmaSwarm, and two separate systems both named DrugAgent — used coordinated LLM agents for hit identification, hypothesis generation, and repurposing, though most report no wet-lab validation yet. A separate framework for automating literature screening and knowledge synthesis showed it could identify relevant studies within large, imbalanced literature corpora.
+
+Across today's studies, the common thread is a validation gap: models performing well internally or on benchmarks but losing ground externally or lacking real-world testing, underscoring that prospective and external validation remain the field's main bottleneck.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. PANORAMA: AI vs. radiologists for pancreatic cancer detection on CT — https://pubmed.ncbi.nlm.nih.gov/41275871/
+2. ePAI: early and prediagnostic pancreatic cancer detection from CT — https://arxiv.org/abs/2601.22134
+3. ML-based cirrhosis risk stratification model — https://www.dovepress.com/a-machine-learning-based-model-for-cirrhosis-risk-stratification-incor-peer-reviewed-fulltext-article-IJGM
+4. Benchmarking GPT-5 for biomedical natural language processing — https://arxiv.org/abs/2509.04462
+5. Medical coding language model trained on 1.8 million patients — https://arxiv.org/abs/2603.00221
+6. RAG-Coding: multi-agent LLM medical coding system — https://arxiv.org/abs/2605.27377
+7. MADD: Multi-Agent Drug Discovery Orchestra — https://arxiv.org/abs/2511.08217
