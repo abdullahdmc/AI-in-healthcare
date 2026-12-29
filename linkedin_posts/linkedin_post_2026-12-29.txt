@@ -1,0 +1,22 @@
+AI in healthcare research roundup
+
+In prognostic and diagnostic modeling, a systematic review and meta-analysis of 1,063 neurosurgery studies (2015-2026) found diagnostic models outperforming prognostic ones on average, with neuro-oncology accounting for 44% of the literature. A new framework, MedXAI, paired deep vision models with retrieval-augmented expert knowledge for seizure-onset-zone localization and diabetic retinopathy grading, improving cross-domain generalization by 3% and rare-class F1 by 10% across ten multicenter datasets. In breast cancer, an XGBoost survival model externally validated on an independent TCGA cohort of 304 patients reached a concordance index of 0.750 for predicting disease-free survival.
+
+On large language models in healthcare, a new pipeline called UODBLLM extracted structured data from 1,800 MRI reports with a 100% completion rate while keeping protected health information inside institutional systems, averaging 8.9 seconds and about $0.009 per report. Separately, a benchmarking study found that general-purpose LLMs such as GPT-4 and Claude recall over 60% of gene associations for rare diseases but struggle with phenotype recall, and a 4,917-case study across ten languages showed GPT-4o placing the correct rare-disease diagnosis first in roughly 17-21% of cases regardless of language.
+
+In agentic AI, several new multi-agent systems targeted biomedical research and clinical workflows. AutoScientists reached a 74.4% average leaderboard percentile on BioML-Bench's 24 end-to-end tasks, with its largest gains in drug discovery (64.5%, versus 47.9% for a prior agent). BioResearcher posted an 83.5% pass rate on biomedical research tasks versus 45.1% for a GPT-5.5 baseline. Most notably, DeepRare, published in Nature, used traceable multi-agent reasoning for rare-disease diagnosis across 2,919 diseases, reaching 57.18% Recall@1 and 95.4% expert agreement with its reasoning chains. A more sobering counterpoint came from TeleMedBench, where no evaluated clinical agent configuration passed more than 25% of interactive online consultation encounters end-to-end.
+
+Together, these studies point to a field where narrow, well-scoped agentic and LLM tools are starting to show strong, auditable performance on specific tasks, while general-purpose clinical reasoning and multi-turn consultation remain considerably harder to get right.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #ClinicalAI #HealthTech
+
+Sources:
+1. Clinical predictions using AI in neurosurgery: systematic review and meta-analysis — https://arxiv.org/abs/2611.12385
+2. MedXAI: Retrieval-Augmented and Self-Verifying Framework for Knowledge-Guided Medical Image Analysis — https://arxiv.org/abs/2512.10098
+3. ML-Based Prediction of Disease-Free Survival in Breast Cancer With External Validation — https://medinform.jmir.org/2026/1/e101633
+4. UODBLLM: LLM pipeline for structured EHR data extraction with PHI protection — https://pubmed.ncbi.nlm.nih.gov/41494167/
+5. Consistent performance of LLMs in rare disease diagnosis across ten languages and 4,917 cases — https://pubmed.ncbi.nlm.nih.gov/41092581/
+6. AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation — https://arxiv.org/abs/2605.28655
+7. BioResearcher: Scenario-Guided Multi-Agent for Translational Medicine — https://arxiv.org/abs/2605.05985
+8. An agentic system for rare disease diagnosis with traceable reasoning (DeepRare) — https://pubmed.ncbi.nlm.nih.gov/41708847/
+9. TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations — https://arxiv.org/abs/2611.38796
