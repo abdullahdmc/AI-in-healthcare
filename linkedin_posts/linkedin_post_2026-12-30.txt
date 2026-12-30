@@ -1,0 +1,22 @@
+AI in Healthcare: Today's Research Roundup
+
+In prognostic and risk-prediction modeling, a JMIR meta-analysis pooled 68 studies on machine learning for poststroke mortality, finding moderate pooled discrimination (around 0.74) and calling ML a feasible auxiliary tool for flagging high-risk stroke patients, with notable heterogeneity. A wearable model, SweetDeep, screened for type 2 diabetes non-invasively from smartwatch data on 285 participants, reaching 82.5% patient-level accuracy, rising to 84.5% when allowed to abstain on its least confident 10% of cases. A missing-aware multimodal framework for non-small cell lung cancer combined CT, histopathology, and clinical variables to predict survival despite incomplete data. Two EHR-based tools stood out: the Early Warning Index, already used clinically to flag deterioration risk across 18,633 patients (C-statistic 0.796), and TRACER, which adapts admission-risk models in real time as clinical conditions shift.
+
+On the LLM side, a JCO Oncology Practice study used an LLM to flag goals-of-care documentation across nearly 1,400 oncology notes, identifying such conversations in about 40% of notes. Two evaluation efforts pushed back on how LLMs are benchmarked: SCMPE found a sharp drop when dental LLMs moved from static knowledge questions to dynamic multi-turn patient dialogue, while an audit of MedCalc-Bench flagged 26.6% of its reference labels as clinically suspect, a reminder that benchmarks need ongoing physician oversight too.
+
+In agentic AI, several multi-agent systems targeted image-heavy diagnostics: LungNoduleAgent used a "roundtable" of reasoning agents to beat vision-language and expert baselines on lung nodule malignancy grading, RADAR paired retrieval with multi-agent reasoning for rare brain disease diagnosis from MRI, and PathAgent applied training-free agentic reasoning to whole-slide pathology images with traceable, evidence-linked decisions. A CP-Env benchmark simulated full hospital pathways, from triage to multidisciplinary meetings, and found most LLMs still hallucinate as pathways grow complex. A survey of agentic AI in drug discovery reported deployments compressing some workflows from months to hours, though reliability remains an open problem.
+
+Across all three areas, the throughline is the same: models keep showing strong narrow-task performance, but the harder work now is validating them on realistic, multi-step clinical workflows and holding their benchmarks to the same scrutiny as the models themselves.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Predictive Value of Machine Learning for Poststroke Mortality Risk: Systematic Review and Meta-Analysis — https://pubmed.ncbi.nlm.nih.gov/41926763/
+2. SweetDeep: A Wearable AI Solution for Real-Time Non-Invasive Diabetes Screening — https://arxiv.org/abs/2512.03471
+3. Early Warning Index for Patient Deteriorations in Hospitals — https://arxiv.org/abs/2512.14683
+4. TRACER: Transfer Learning based Real-time Adaptation for Clinical Evolving Risk — https://arxiv.org/abs/2512.12795
+5. Feasibility Study for Using Large Language Models to Identify Goals-of-Care Documentation at Scale in Patients With Advanced Cancer — https://pubmed.ncbi.nlm.nih.gov/40209123/
+6. Scalable Stewardship of an LLM-Assisted Clinical Benchmark with Physician Oversight — https://arxiv.org/abs/2512.19691
+7. LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules — https://arxiv.org/abs/2511.21042
+8. CP-Env: Evaluating Large Language Models on Clinical Pathways in a Controllable Hospital Environment — https://arxiv.org/abs/2512.10206
+9. AI Agents in Drug Discovery — https://arxiv.org/abs/2510.27130
