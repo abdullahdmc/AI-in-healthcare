@@ -1,0 +1,22 @@
+AI in Healthcare: Today's Research Roundup
+
+In prognostic and diagnostic modeling, several imaging and oncology studies reported concrete performance gains. An XGBoost model trained on 214 unresectable pancreatic cancer patients outperformed Cox regression, LASSO, random survival forests, and SVM for overall survival prediction, with risk groups separating significantly (p < 0.001); a related review of 12 studies found random forests, XGBoost, and deep learning consistently beating TNM staging for PDAC prognosis. In imaging, a 3D CNN for lung nodule classification on LIDC-IDRI reached a binary ROC-AUC of 0.9383, a seven-architecture comparison on multi-disease chest X-rays saw every model exceed 90% accuracy, and a deep learning diabetic retinopathy screener hit an AUC of 0.941 with 98.15% sensitivity and 90.08% specificity in a 474-participant prospective study. Two systematic reviews of sepsis and sepsis-AKI mortality prediction confirmed ML models generally outperform traditional scores, while flagging ongoing risk-of-bias concerns.
+
+On the LLM side, drug-drug interaction prediction improved markedly with DDI-JUDGE's in-context-learning-plus-judge approach (AUC 0.642 to 0.788), while a new benchmark showed medical vision-language models trade off hallucination resistance against sycophancy, with no model yet safe on both axes. A newly validated Nursing Process Evaluation Tool found a moderate-to-large quality gap (Cohen's d = 0.60) across AI-generated nursing care plans, and a 58-study scoping review of AI-generated radiology reports catalogued nine public benchmarks but called for more clinical validation.
+
+In agentic AI, a new EHR benchmark (ART) found LLM agents still fail 28-64% of aggregation and threshold-reasoning tasks despite near-perfect retrieval, while a five-agent CrewAI system lifted neurology board-exam accuracy from 69.5% to 89.2% over its base model. A radiology agent-core benchmark found even top-performing Claude models completing only 30.1% of report-generation tasks, and a review of agentic radiology systems put current hallucination rates at 8-15%.
+
+Across all three areas, narrow benchmark gains keep arriving faster than the multi-step, real-world validation needed to trust these systems in practice.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. Application of machine learning for prognostic modeling in unresectable pancreatic cancer treated with chemoradiotherapy — https://pmc.ncbi.nlm.nih.gov/articles/PMC12433842/
+2. Lung nodule classification on CT scan patches using 3D convolutional neural networks — https://arxiv.org/abs/2602.12750
+3. Screening and evaluation of diabetic retinopathy via a deep learning network model: A prospective study — https://pmc.ncbi.nlm.nih.gov/articles/PMC11580591/
+4. Improving drug-drug interaction prediction via in-context learning and judging with large language models — https://pmc.ncbi.nlm.nih.gov/articles/PMC12171303/
+5. Development and validation of the Nursing Process Evaluation Tool (NPET) — https://pmc.ncbi.nlm.nih.gov/articles/PMC12639769/
+6. Synthesizing Evidence Regarding AI-Generated Radiological Reports Based on Medical Images: Scoping Review — https://www.jmir.org/2026/1/e104774
+7. ART: Action-based Reasoning Task Benchmarking for Medical AI Agents — https://arxiv.org/abs/2601.08988
+8. A multi-agent approach to neurological clinical reasoning — https://pmc.ncbi.nlm.nih.gov/articles/PMC12677565/
+9. Can Modern LLMs Act as Agent Cores in Radiology Environments? — https://arxiv.org/abs/2412.09529
