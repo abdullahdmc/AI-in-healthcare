@@ -1,0 +1,20 @@
+AI in Healthcare: Daily Research Roundup
+
+New machine learning work this round spans imaging and risk prediction. A JMIR systematic review and meta-analysis pooled diagnostic-accuracy data on image-based ML for osteoporosis, while a Frontiers in Neurology study compared five ML methods (logistic regression, random forest, gradient boosting, SVM, k-NN) for stroke risk prediction, flagging data imbalance and limited interpretability as open issues. On the imaging side, a multicenter npj Digital Medicine study validated PCN-AI, a deep learning CT model for pancreatic cystic neoplasms, reporting AUCs of 0.845-0.988 across four classification tasks and outperforming radiologist double-reading in a prospective cohort. A Radiology: Cardiothoracic Imaging paper combined the Sybil lung cancer risk model with a nodule detector across 5,110 low-dose CT exams, and a Radiology: Imaging Cancer network meta-analysis compared AI-integrated versus standard mammography screening pathways on diagnostic accuracy. A new attention-based multimodal fusion model (AMO-ENE) and an ECG foundation model fine-tuned for coronary CT angiography outcomes round out the imaging and cardiology additions.
+
+On large language models in healthcare, an npj Digital Medicine study evaluated an LLM workflow built on retrieval-augmented generation for emergency department triage, referral, and diagnosis support using the MIMIC-ED dataset. A BMC Medical Imaging study compared zero-shot and few-shot prompting across three LLMs for classifying bladder lesions under the VI-RADS reporting scale. A Cureus study tested whether ChatGPT-generated SOAP notes could carry measurable empathy when explicitly prompted, using the CARE Measure and the Empathic Communication Coding System, and found the empathetic language present but largely formulaic and prompt-dependent.
+
+In agentic AI for medicine and health research, a PLOS One scoping review screened 1,070 records down to 43 included studies (36 from 2025) on AI agents in healthcare research, describing the field as moving quickly from conceptual frameworks to functional prototypes. A JMIR viewpoint proposed a three-tier "harness-centered" framework for designing and evaluating clinical LLM agents, separating task success, clinical correctness, process safety, and operational reliability. Almanac Copilot, an autonomous EHR-navigation agent, reported a 74% task completion rate across 221 synthetic tasks for retrieval and order placement, and a narrative review in the Journal of Medical Artificial Intelligence examined how LLM-powered agentic systems could address limitations of traditional predictive AI in pharmacovigilance.
+
+Across all three areas, the throughline is the same: imaging and risk models are reaching stronger external and prospective validation, LLM tools are being tested against specific clinical documentation and triage tasks rather than general benchmarks, and agentic systems are still mostly at the framework and prototype stage, with evaluation methodology itself becoming a research focus.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. The Diagnostic Value of Image-Based Machine Learning for Osteoporosis: Systematic Review and Meta-Analysis — https://pubmed.ncbi.nlm.nih.gov/41544126/
+2. Deep learning CT model for stratified diagnosis of pancreatic cystic neoplasms — https://pubmed.ncbi.nlm.nih.gov/41083668/
+3. AI-integrated versus standard mammography screening pathways: a systematic review and network meta-analysis — https://pubs.rsna.org/doi/abs/10.1148/rycan.260297
+4. Evaluating large language model workflows in clinical decision support for triage and referral and diagnosis — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12064692/
+5. Evaluating the Presence of Empathic Communication in ChatGPT-Produced Clinical Notes — https://pubmed.ncbi.nlm.nih.gov/41782782/
+6. Artificial intelligence agents in healthcare research: A scoping review — https://pmc.ncbi.nlm.nih.gov/articles/PMC12890167
+7. Almanac Copilot: Towards Autonomous Electronic Health Record Navigation — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11957189/
