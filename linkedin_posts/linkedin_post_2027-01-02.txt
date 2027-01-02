@@ -1,0 +1,22 @@
+AI in Healthcare: Daily Research Update
+
+On the prediction-model side, several new studies push risk scoring toward earlier, multi-source detection. CardiOmicScore, a multitask deep learning framework built on UK Biobank proteomic and metabolomic data, predicts six common cardiovascular diseases with C-indices of 0.69-0.82 (proteomics) and 0.64-0.74 (metabolomics), and improves prediction up to 15 years before disease onset when combined with clinical data. A related study trained a vision transformer on 44,672 liver MRIs to derive a cardiovascular risk score from liver imaging alone. A new supervised representation-learning approach for longitudinal EHR data outperformed masked, autoregressive, and contrastive pretraining baselines on mortality and readmission prediction, while a dual-model deep learning system (PROGRESS) used a single baseline CSF biomarker panel, drawn from over 3,000 participants across 43 Alzheimer's centers, to estimate time to conversion from mild cognitive impairment to dementia. A smaller study comparing logistic regression, elastic net, random forest, and XGBoost for 30-day readmission in people with HIV found the task remains difficult even with richer predictors.
+
+On LLMs in healthcare, new comparative work continues to probe where these models hold up and where they don't. A 12-specialty evaluation of GPT-4o, GPT-3.5-Turbo, and Claude-3-Sonnet found strong diagnostic accuracy but inconsistent therapeutic recommendations. A staged-disclosure diagnostic study found Claude 3.7 Sonnet reaching 83.3% accuracy once full case information was available. In dermatology and ophthalmology, LLMs showed mixed results on rare skin disease case reports and reached 82.4% accuracy on corneal disease identification, edging out the 75.7% scored by human respondents on a board-prep course.
+
+On agentic AI in medicine, a review of "agentic bioinformatics" mapped how AI agents are being woven into biological data analysis, drug discovery, and synthetic biology end to end, while two new systems target more specific workflows: PrivMeSA, a privacy-aware multi-agent framework that pairs a local and a remote LLM so sensitive data never leaves the local model, and a multi-agent chest radiography tool that combines deterministic image segmentation with an LLM-driven consultative interface for medical trainees.
+
+Across all three areas, the throughline is specificity: prediction models are mining richer biological and imaging signals for earlier detection, LLMs are being tested against narrower and harder clinical edge cases, and agentic systems are starting to address the practical constraints, like privacy and workflow integration, that stand between prototypes and real clinical use.
+
+#AIinHealthcare #MachineLearning #LLM #AgenticAI #DigitalHealth #ClinicalAI #HealthTech
+
+Sources:
+1. AI-based multiomics profiling (CardiOmicScore) for cardiovascular disease prediction — https://pubmed.ncbi.nlm.nih.gov/41629312/
+2. Deep learning predicts cardiovascular events from liver imaging — https://pubmed.ncbi.nlm.nih.gov/40671834/
+3. Dual-Model Deep Learning for Alzheimer's Prognostication (PROGRESS) — https://arxiv.org/abs/2512.19099
+4. Performance of large language models across 12 medical specialties — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12903388/
+5. Comparative analysis of LLMs in clinical diagnosis across common and complex cases — https://pubmed.ncbi.nlm.nih.gov/40510808/
+6. Diagnostic performance of LLMs in corneal diseases vs. human specialists — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12110359/
+7. Streamline automated biomedical discoveries with agentic bioinformatics — https://pubmed.ncbi.nlm.nih.gov/41016012/
+8. PrivMeSA: privacy-aware self-evolving multi-agent system for medicine — https://arxiv.org/abs/2609.38458
+9. Multi-Agent AI for Chest Radiography (sequential segmentation + LLM consultative tool) — https://sciety.org/articles/activity/10.64898/2026.05.29.26354432
